@@ -1,0 +1,84 @@
+{
+ "schema_version": "1.0",
+ "model": "A3_logistic_price_plus_xg_xgonly_train",
+ "features": [
+  "P_odds",
+  "C_odds",
+  "home_xg_for",
+  "home_xg_against",
+  "away_xg_for",
+  "away_xg_against",
+  "has_xg_home",
+  "has_xg_away"
+ ],
+ "target": "home_-0.25_win",
+ "train_filter": "keep train/val rows where BOTH teams have rolling xG",
+ "scaler": {
+  "mean": [
+   2.0831923484802246,
+   2.0876059532165527,
+   1.4160161018371582,
+   1.4329251050949097,
+   1.4371572732925415,
+   1.4182085990905762,
+   1.0,
+   1.0
+  ],
+  "std": [
+   0.9909195899963379,
+   1.0012640953063965,
+   0.416122704744339,
+   0.3742605149745941,
+   0.4252646267414093,
+   0.37250688672065735,
+   1.0,
+   1.0
+  ]
+ },
+ "medians_train_xgonly_impute": {
+  "P_odds": 1.84,
+  "C_odds": 1.84,
+  "home_xg_for": 1.3681,
+  "home_xg_against": 1.41493,
+  "away_xg_for": 1.39309,
+  "away_xg_against": 1.40173,
+  "has_xg_home": 0.0,
+  "has_xg_away": 0.0
+ },
+ "weights": {
+  "coef": [
+   -0.21740244328975677,
+   -0.21527622640132904,
+   0.22039619088172913,
+   -0.1235380545258522,
+   -0.07806321978569031,
+   0.1100206971168518,
+   0.0,
+   0.0
+  ],
+  "intercept": -0.2949379086494446
+ },
+ "l2": 0.1,
+ "val_selection": [
+  [
+   0.6362,
+   0.1
+  ],
+  [
+   0.6363,
+   0.01
+  ],
+  [
+   0.6367,
+   0.001
+  ],
+  [
+   0.6368,
+   0.0001
+  ]
+ ],
+ "solver": "sklearn lbfgs (memory-frugal)",
+ "xg_source": "afb_team_rolling_xg (point-in-time verified in A2 task)",
+ "seed": 20261125,
+ "created_at": "2026-11-25T08:57:19+00:00"
+}

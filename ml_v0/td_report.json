@@ -1,0 +1,194 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-td-nonprice-001",
+ "created_at": "2026-11-23T14:09:28+00:00",
+ "protocol": {
+  "n": {
+   "train": 26404,
+   "val": 22344,
+   "test": 13836
+  },
+  "windows": "T-B locked (train 2023-08..2024-12 / val 2025 / test 2026-01..06)",
+  "selection": "l2 x feature-subset grid on val only; test evaluated once",
+  "base_rate_test": 0.4247
+ },
+ "test_metrics": {
+  "A1(nonprice)": {
+   "n": 13836,
+   "accuracy": 0.5924,
+   "log_loss": 0.6624
+  },
+  "A0(P,C)": {
+   "n": 13836,
+   "accuracy": 0.622,
+   "log_loss": 0.6449
+  },
+  "c_only(market_proxy)": {
+   "n": 13836,
+   "accuracy": 0.623,
+   "log_loss": 0.6447
+  },
+  "random": {
+   "n": 13836,
+   "accuracy": 0.4983,
+   "log_loss": 10.3976
+  },
+  "always_favourite": {
+   "n": 13836,
+   "accuracy": 0.6038,
+   "log_loss": 8.2108
+  }
+ },
+ "verdict": "A1 LL 0.6624 vs A0 0.6449 -> A1 冇超過 A0 — 非價格特徵無增量預測力（如實）",
+ "beat_a0": false,
+ "calibration_A1_test": [
+  {
+   "bin": "0.1-0.2",
+   "n": 138,
+   "mean_pred": 0.1801,
+   "empirical_win_rate": 0.0
+  },
+  {
+   "bin": "0.2-0.3",
+   "n": 1275,
+   "mean_pred": 0.2571,
+   "empirical_win_rate": 0.3443
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 3883,
+   "mean_pred": 0.3527,
+   "empirical_win_rate": 0.3235
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 4169,
+   "mean_pred": 0.4488,
+   "empirical_win_rate": 0.4502
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 2977,
+   "mean_pred": 0.5457,
+   "empirical_win_rate": 0.4699
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 1158,
+   "mean_pred": 0.6435,
+   "empirical_win_rate": 0.6598
+  },
+  {
+   "bin": "0.7-0.8",
+   "n": 230,
+   "mean_pred": 0.7354,
+   "empirical_win_rate": 0.613
+  },
+  {
+   "bin": "0.8-0.9",
+   "n": 6,
+   "mean_pred": 0.8439,
+   "empirical_win_rate": 0.0
+  }
+ ],
+ "missing_handling": {
+  "strategy": "median impute (train-window medians) + has_history flags",
+  "test_missing": {
+   "home_h2h5_winrate": {
+    "n": 1246,
+    "prop": 0.0901
+   },
+   "away_h2h5_winrate": {
+    "n": 1246,
+    "prop": 0.0901
+   },
+   "home_h2h5_avg_goals": {
+    "n": 1246,
+    "prop": 0.0901
+   },
+   "away_h2h5_avg_goals": {
+    "n": 1246,
+    "prop": 0.0901
+   }
+  }
+ },
+ "breakdown_by_league": {
+  "Serie A": {
+   "n": 2360,
+   "accuracy": 0.6174,
+   "log_loss": 0.632
+  },
+  "Premier League": {
+   "n": 2194,
+   "accuracy": 0.5615,
+   "log_loss": 0.6686
+  },
+  "La Liga": {
+   "n": 2186,
+   "accuracy": 0.5924,
+   "log_loss": 0.6857
+  },
+  "Bundesliga": {
+   "n": 1711,
+   "accuracy": 0.6674,
+   "log_loss": 0.6179
+  },
+  "A-League Men": {
+   "n": 1230,
+   "accuracy": 0.5772,
+   "log_loss": 0.6636
+  },
+  "Ligue 1": {
+   "n": 1128,
+   "accuracy": 0.6099,
+   "log_loss": 0.6485
+  },
+  "UEL": {
+   "n": 785,
+   "accuracy": 0.5439,
+   "log_loss": 0.7135
+  },
+  "FA Cup": {
+   "n": 547,
+   "accuracy": 0.5539,
+   "log_loss": 0.6954
+  },
+  "UCL": {
+   "n": 497,
+   "accuracy": 0.5915,
+   "log_loss": 0.6674
+  },
+  "UECL": {
+   "n": 446,
+   "accuracy": 0.3879,
+   "log_loss": 0.7517
+  },
+  "AFC Champions League": {
+   "n": 269,
+   "accuracy": 0.658,
+   "log_loss": 0.6752
+  },
+  "AFC Champions League Two": {
+   "n": 179,
+   "accuracy": 0.4358,
+   "log_loss": 0.7217
+  },
+  "Copa del Rey": {
+   "n": 123,
+   "accuracy": 0.6016,
+   "log_loss": 0.7101
+  },
+  "Coppa Italia": {
+   "n": 122,
+   "accuracy": 0.8279,
+   "log_loss": 0.5204
+  },
+  "EFL Cup": {
+   "n": 59,
+   "accuracy": 0.7797,
+   "log_loss": 0.5594
+  }
+ },
+ "model_card": "ml_v0/ah1_model.json",
+ "incident_note": "run moved to memory-frugal implementation after cgroup-OOM kills (4GB limit, 41 kills); grid checkpoint resumed"
+}

@@ -1,0 +1,58 @@
+{
+ "schema_version": "1.0",
+ "model": "A0_logistic_pc",
+ "features": [
+  "P_odds",
+  "C_odds"
+ ],
+ "target": "home_-0.25_win (settlement=='win')",
+ "scaler": {
+  "mean": [
+   2.1344800412431755,
+   2.1494329061717354
+  ],
+  "std": [
+   1.2810514127011094,
+   1.4280929881003703
+  ]
+ },
+ "weights": {
+  "coef": [
+   -0.4606277134216864,
+   -0.4893196513318111
+  ],
+  "intercept": -0.2668866745691043
+ },
+ "l2": 0.01,
+ "l2_grid": [
+  0.0,
+  0.0001,
+  0.001,
+  0.01
+ ],
+ "val_log_loss_by_l2": [
+  [
+   0.0,
+   0.6499
+  ],
+  [
+   0.0001,
+   0.6498
+  ],
+  [
+   0.001,
+   0.6498
+  ],
+  [
+   0.01,
+   0.6492
+  ]
+ ],
+ "fit_rows": {
+  "train": 27156,
+  "refit_train_plus_val": 49749
+ },
+ "solver": "full-batch GD lr=0.1 epochs=3000 (deterministic, seed irrelevant to fit)",
+ "seed": 20261123,
+ "created_at": "2026-11-25T08:54:25+00:00"
+}

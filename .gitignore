@@ -115,3 +115,10 @@ __pycache__/
 
 # Local JS deps
 node_modules/
+
+# --- ml_v0 large data artifacts (research outputs; keep code + small reports only) ---
+ml_v0/*.jsonl
+ml_v0/*.log
+ml_v0/*.parquet
+ml_v0/catboost_info/
+ml_v0/dc_model_cache/

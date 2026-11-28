@@ -1,0 +1,289 @@
+{
+ "task": "ah-ah-plan-001 coverage audit (read-only)",
+ "generated_at": "2026-11-22T11:47:55.205212Z",
+ "definitions": {
+  "kickoff": "matches.match_date + match_time (UTC as stored); missing time -> 12:00 fallback",
+  "T-6h input": "first quote of the book <= kickoff - 6h",
+  "T-1h quote": "first quote of the book <= kickoff - 1h",
+  "measurable": "same book quoted at/before both T-6h and T-1h (movement per-book computable)"
+ },
+ "row_level": {
+  "n_rows_home_minus025": 274883,
+  "n_matches_with_quotes": 18654,
+  "n_matches_with_meta": 18654
+ },
+ "match_level": {
+  "n_matches": 18654,
+  "any_6h": 18225,
+  "any_1h": 18252,
+  "measurable_any_book": 18225,
+  "measurable_median_ok": 0,
+  "has_scores": 18638,
+  "label_ok": 18214
+ },
+ "per_book": {
+  "book_16": {
+   "n_matches": 17514,
+   "n_6h": 16864,
+   "n_1h": 16949,
+   "n_both": 16864
+  },
+  "book_417": {
+   "n_matches": 15502,
+   "n_6h": 14891,
+   "n_1h": 14913,
+   "n_both": 14891
+  },
+  "book_44": {
+   "n_matches": 15605,
+   "n_6h": 14815,
+   "n_1h": 14887,
+   "n_both": 14815
+  },
+  "book_500": {
+   "n_matches": 12173,
+   "n_6h": 11462,
+   "n_1h": 11500,
+   "n_both": 11462
+  },
+  "book_575": {
+   "n_matches": 8961,
+   "n_6h": 8191,
+   "n_1h": 8276,
+   "n_both": 8191
+  },
+  "book_550": {
+   "n_matches": 8403,
+   "n_6h": 8138,
+   "n_1h": 8163,
+   "n_both": 8138
+  },
+  "book_43": {
+   "n_matches": 8028,
+   "n_6h": 7276,
+   "n_1h": 7370,
+   "n_both": 7276
+  },
+  "book_27": {
+   "n_matches": 4484,
+   "n_6h": 3826,
+   "n_1h": 3896,
+   "n_both": 3826
+  },
+  "book_899": {
+   "n_matches": 3153,
+   "n_6h": 3112,
+   "n_1h": 3129,
+   "n_both": 3112
+  },
+  "book_909": {
+   "n_matches": 3016,
+   "n_6h": 2940,
+   "n_1h": 2980,
+   "n_both": 2940
+  },
+  "book_1011": {
+   "n_matches": 2659,
+   "n_6h": 2643,
+   "n_1h": 2646,
+   "n_both": 2643
+  },
+  "book_573": {
+   "n_matches": 2409,
+   "n_6h": 2083,
+   "n_1h": 2084,
+   "n_both": 2083
+  },
+  "book_997": {
+   "n_matches": 1986,
+   "n_6h": 1943,
+   "n_1h": 1962,
+   "n_both": 1943
+  },
+  "book_1193": {
+   "n_matches": 467,
+   "n_6h": 464,
+   "n_1h": 464,
+   "n_both": 464
+  }
+ },
+ "by_season": {
+  "2015/16": {
+   "n": 1613,
+   "measurable": 1549,
+   "label_ok": 1545
+  },
+  "2016/17": {
+   "n": 1464,
+   "measurable": 1419,
+   "label_ok": 1416
+  },
+  "2017/18": {
+   "n": 1460,
+   "measurable": 1431,
+   "label_ok": 1427
+  },
+  "2018/19": {
+   "n": 1563,
+   "measurable": 1529,
+   "label_ok": 1529
+  },
+  "2019/20": {
+   "n": 936,
+   "measurable": 910,
+   "label_ok": 910
+  },
+  "2020/21": {
+   "n": 1316,
+   "measurable": 1155,
+   "label_ok": 1155
+  },
+  "2021/22": {
+   "n": 1114,
+   "measurable": 1088,
+   "label_ok": 1088
+  },
+  "2022/23": {
+   "n": 1003,
+   "measurable": 977,
+   "label_ok": 977
+  },
+  "2023/24": {
+   "n": 2682,
+   "measurable": 2677,
+   "label_ok": 2677
+  },
+  "2024/25": {
+   "n": 2758,
+   "measurable": 2750,
+   "label_ok": 2750
+  },
+  "2025/26": {
+   "n": 2745,
+   "measurable": 2740,
+   "label_ok": 2740
+  }
+ },
+ "by_league_top": {
+  "Serie A": {
+   "n": 2416,
+   "measurable": 2337,
+   "label_ok": 2333
+  },
+  "Premier League": {
+   "n": 2398,
+   "measurable": 2357,
+   "label_ok": 2356
+  },
+  "La Liga": {
+   "n": 2096,
+   "measurable": 2059,
+   "label_ok": 2059
+  },
+  "Bundesliga": {
+   "n": 1604,
+   "measurable": 1594,
+   "label_ok": 1594
+  },
+  "Ligue 1": {
+   "n": 1213,
+   "measurable": 1213,
+   "label_ok": 1211
+  },
+  "J1 League": {
+   "n": 1170,
+   "measurable": 1165,
+   "label_ok": 1163
+  },
+  "UEL": {
+   "n": 1100,
+   "measurable": 1057,
+   "label_ok": 1057
+  },
+  "FA Cup": {
+   "n": 986,
+   "measurable": 974,
+   "label_ok": 974
+  },
+  "A-League Men": {
+   "n": 923,
+   "measurable": 890,
+   "label_ok": 890
+  },
+  "Chinese Super League": {
+   "n": 813,
+   "measurable": 779,
+   "label_ok": 777
+  },
+  "UCL": {
+   "n": 799,
+   "measurable": 770,
+   "label_ok": 770
+  },
+  "UECL": {
+   "n": 627,
+   "measurable": 627,
+   "label_ok": 627
+  },
+  "Copa del Rey": {
+   "n": 577,
+   "measurable": 568,
+   "label_ok": 568
+  },
+  "EFL Cup": {
+   "n": 512,
+   "measurable": 509,
+   "label_ok": 509
+  },
+  "Coppa Italia": {
+   "n": 381,
+   "measurable": 379,
+   "label_ok": 379
+  },
+  "K League 1": {
+   "n": 319,
+   "measurable": 315,
+   "label_ok": 315
+  },
+  "AFC Champions League": {
+   "n": 261,
+   "measurable": 259,
+   "label_ok": 259
+  },
+  "AFC Champions League Two": {
+   "n": 194,
+   "measurable": 188,
+   "label_ok": 188
+  },
+  "Emperor's Cup": {
+   "n": 157,
+   "measurable": 143,
+   "label_ok": 143
+  },
+  "J.League Cup": {
+   "n": 62,
+   "measurable": 19,
+   "label_ok": 19
+  },
+  "Australia Cup": {
+   "n": 31,
+   "measurable": 11,
+   "label_ok": 11
+  },
+  "Chinese FA Cup": {
+   "n": 6,
+   "measurable": 6,
+   "label_ok": 6
+  },
+  "Coupe de France": {
+   "n": 5,
+   "measurable": 4,
+   "label_ok": 4
+  },
+  "DFB Pokal": {
+   "n": 4,
+   "measurable": 2,
+   "label_ok": 2
+  }
+ }
+}

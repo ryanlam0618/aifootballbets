@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-tc-model-a3-sigtest-001",
+ "created_at": "2026-11-25T08:58:28+00:00",
+ "purpose": "post-hoc significance interpretation of A3 vs A2 (0.0011 LL) — NOT model selection; recorded as-is",
+ "subset": {
+  "n": 13539,
+  "windows": "T-B locked; xG-covered test rows"
+ },
+ "reproduction_checks": {
+  "A3_subset_LL": {
+   "recomputed": 0.6428,
+   "recorded": 0.6428
+  },
+  "A2_subset_LL": {
+   "recomputed": 0.6439,
+   "recorded": 0.6439
+  },
+  "all_ok": true
+ },
+ "paired_bootstrap_A3_vs_A2": {
+  "point_estimate_LL_diff_A3_minus_A2": -0.001156,
+  "ci95": [
+   -0.002254,
+   -7.4e-05
+  ],
+  "p_two_sided_estimate": 0.037,
+  "p_le0": 0.9815,
+  "p_ge0": 0.0185,
+  "n_boot": 10000,
+  "interpretation": "CI 唔包 0 → 顯著"
+ },
+ "mcnemar_A3_vs_A2_accuracy": {
+  "b_A3_right_A2_wrong": 321,
+  "c_A3_wrong_A2_right": 365,
+  "n_discordant": 686,
+  "p_exact_two_sided": 0.1006,
+  "significant_0.05": false
+ },
+ "accuracy_values": {
+  "A3": 0.6158,
+  "A2": 0.619
+ },
+ "model_sources": {
+  "A3": "ah3_model.json (saved weights/scaler/medians — zero refit)",
+  "A2": "ah2_model.json (saved weights/scaler/medians — zero refit)"
+ },
+ "seed": 20261125
+}

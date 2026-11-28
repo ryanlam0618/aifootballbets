@@ -1,0 +1,209 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-ah-plan-001/T-C",
+ "created_at": "2026-11-25T08:54:25+00:00",
+ "protocol": {
+  "unit": "per-(match,book) rows, windows train/val/test only",
+  "split": "T-B locked windows (match-date based)",
+  "hyperparams": "l2 chosen on val (one-shot grid), refit train+val, test evaluated once",
+  "n": {
+   "train": 27156,
+   "val": 22593,
+   "test": 13928
+  },
+  "base_rate": {
+   "train": 0.4525,
+   "val": 0.4559,
+   "test": 0.4242
+  }
+ },
+ "test_metrics": {
+  "A0(P,C)": {
+   "n": 13928,
+   "accuracy": 0.6201,
+   "log_loss": 0.6451
+  },
+  "c_only(market_proxy)": {
+   "n": 13928,
+   "accuracy": 0.621,
+   "log_loss": 0.6451
+  },
+  "p_only": {
+   "n": 13928,
+   "accuracy": 0.6196,
+   "log_loss": 0.6457
+  },
+  "random": {
+   "n": 13928,
+   "accuracy": 0.4987,
+   "log_loss": 10.3884
+  },
+  "always_favourite": {
+   "n": 13928,
+   "accuracy": 0.6024,
+   "log_loss": 8.2399
+  }
+ },
+ "market_baseline_note": "sample 冇 away-side 價，真正 implied-prob baseline 唔可計；用 close-only logistic 做市場資訊 proxy（close 價包含市場全部公開資訊）",
+ "verdict": "A0 log_loss 0.6451 vs c_only(market proxy) 0.6451 on test n=13928 -> A0 冇好過 close-only baseline — close 價已經吸收咗 opening 資訊",
+ "beat_market": false,
+ "calibration_A0_test": [
+  {
+   "bin": "0.0-0.1",
+   "n": 250,
+   "mean_pred": 0.0626,
+   "empirical_win_rate": 0.096
+  },
+  {
+   "bin": "0.1-0.2",
+   "n": 608,
+   "mean_pred": 0.1531,
+   "empirical_win_rate": 0.176
+  },
+  {
+   "bin": "0.2-0.3",
+   "n": 1019,
+   "mean_pred": 0.252,
+   "empirical_win_rate": 0.2493
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 1840,
+   "mean_pred": 0.3544,
+   "empirical_win_rate": 0.256
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 3750,
+   "mean_pred": 0.4569,
+   "empirical_win_rate": 0.4035
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 5226,
+   "mean_pred": 0.5485,
+   "empirical_win_rate": 0.5469
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 1235,
+   "mean_pred": 0.6187,
+   "empirical_win_rate": 0.5514
+  }
+ ],
+ "breakdown_test": {
+  "by_season": {
+   "2025-26": {
+    "n": 13928,
+    "accuracy": 0.6201,
+    "log_loss": 0.6451,
+    "win_rate": 0.4242
+   }
+  },
+  "by_league": {
+   "A-League Men": {
+    "n": 1230,
+    "accuracy": 0.5626,
+    "log_loss": 0.6755,
+    "win_rate": 0.3374
+   },
+   "AFC Champions League": {
+    "n": 269,
+    "accuracy": 0.7658,
+    "log_loss": 0.642,
+    "win_rate": 0.5019
+   },
+   "AFC Champions League Two": {
+    "n": 179,
+    "accuracy": 0.5028,
+    "log_loss": 0.7029,
+    "win_rate": 0.514
+   },
+   "Bundesliga": {
+    "n": 1711,
+    "accuracy": 0.675,
+    "log_loss": 0.6205,
+    "win_rate": 0.4103
+   },
+   "Chinese Super League": {
+    "n": 13,
+    "accuracy": 0.6923,
+    "log_loss": 0.6832,
+    "win_rate": 0.0
+   },
+   "Copa del Rey": {
+    "n": 123,
+    "accuracy": 0.626,
+    "log_loss": 0.6012,
+    "win_rate": 0.4715
+   },
+   "Coppa Italia": {
+    "n": 122,
+    "accuracy": 0.6967,
+    "log_loss": 0.6054,
+    "win_rate": 0.2541
+   },
+   "DFB Pokal": {
+    "n": 12,
+    "accuracy": 1.0,
+    "log_loss": 0.3771,
+    "win_rate": 0.0
+   },
+   "EFL Cup": {
+    "n": 59,
+    "accuracy": 0.9661,
+    "log_loss": 0.5498,
+    "win_rate": 0.4068
+   },
+   "FA Cup": {
+    "n": 547,
+    "accuracy": 0.6746,
+    "log_loss": 0.6385,
+    "win_rate": 0.4954
+   },
+   "La Liga": {
+    "n": 2234,
+    "accuracy": 0.5855,
+    "log_loss": 0.6801,
+    "win_rate": 0.487
+   },
+   "Ligue 1": {
+    "n": 1128,
+    "accuracy": 0.5816,
+    "log_loss": 0.6575,
+    "win_rate": 0.3608
+   },
+   "Premier League": {
+    "n": 2194,
+    "accuracy": 0.5848,
+    "log_loss": 0.6502,
+    "win_rate": 0.3929
+   },
+   "Serie A": {
+    "n": 2360,
+    "accuracy": 0.6377,
+    "log_loss": 0.6199,
+    "win_rate": 0.3919
+   },
+   "UCL": {
+    "n": 516,
+    "accuracy": 0.7054,
+    "log_loss": 0.616,
+    "win_rate": 0.5174
+   },
+   "UECL": {
+    "n": 446,
+    "accuracy": 0.6099,
+    "log_loss": 0.633,
+    "win_rate": 0.4686
+   },
+   "UEL": {
+    "n": 785,
+    "accuracy": 0.6331,
+    "log_loss": 0.6375,
+    "win_rate": 0.5376
+   }
+  }
+ },
+ "model_card": "ml_v0/ah0_model_a0.json"
+}

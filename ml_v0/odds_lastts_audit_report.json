@@ -1,0 +1,225 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-dq-lastts-audit-001",
+ "created_at": "2026-11-25T16:03:41",
+ "sample_matches": 18590,
+ "per_market_lastts_vs_kickoff": {
+  "1X2": {
+   "n_matches_with_points": 18590,
+   "buckets": {
+    "<0 (pre-KO)": 11255,
+    ">12h": 6373,
+    "0-2h": 954,
+    "2-4h": 7,
+    "4-12h": 1
+   },
+   "polluted_last_ts_gt_ko": 7130,
+   "pollution_rate": 0.3835
+  },
+  "AH": {
+   "n_matches_with_points": 18590,
+   "buckets": {
+    "<0 (pre-KO)": 10492,
+    "0-2h": 1723,
+    ">12h": 6365,
+    "2-4h": 7,
+    "4-12h": 3
+   },
+   "polluted_last_ts_gt_ko": 7730,
+   "pollution_rate": 0.4158
+  }
+ },
+ "value_comparison_AH_025_home": {
+  "polluted_matches": 7730,
+  "groups": 34531,
+  "cosmetic_same_value": 39,
+  "value_changed": 19962,
+  "no_pre_ko_point": 4634,
+  "post_ko_rows_total": 44370,
+  "post_ko_rows_by_run_id_top": {
+   "phaseB": 43463,
+   "api_t13_tier1": 554,
+   "api_t13_retry": 353
+  },
+  "changed_examples": [
+   {
+    "match_id": 6661279,
+    "book": "book_16",
+    "kickoff": "2015-08-12 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-08-12 09:43:20",
+     "odds": 1.55
+    },
+    "post_ko_values": [
+     1.6,
+     1.68
+    ],
+    "post_ko_first_ts": "2015-11-12 13:07:01",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661279,
+    "book": "book_417",
+    "kickoff": "2015-08-12 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-08-12 08:05:20",
+     "odds": 1.63
+    },
+    "post_ko_values": [
+     1.6,
+     1.77
+    ],
+    "post_ko_first_ts": "2015-11-12 13:42:17",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661285,
+    "book": "book_16",
+    "kickoff": "2015-08-16 12:00:00",
+    "pre_ko_last": {
+     "ts": "2015-08-16 08:15:19",
+     "odds": 2.25
+    },
+    "post_ko_values": [
+     1.73,
+     1.85
+    ],
+    "post_ko_first_ts": "2015-11-12 13:05:43",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661285,
+    "book": "book_417",
+    "kickoff": "2015-08-16 12:00:00",
+    "pre_ko_last": {
+     "ts": "2015-08-16 07:23:11",
+     "odds": 2.43
+    },
+    "post_ko_values": [
+     1.72,
+     1.9
+    ],
+    "post_ko_first_ts": "2015-11-12 13:42:20",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661307,
+    "book": "book_16",
+    "kickoff": "2015-07-22 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-07-22 09:35:31",
+     "odds": 1.4
+    },
+    "post_ko_values": [
+     1.32,
+     1.48
+    ],
+    "post_ko_first_ts": "2015-12-21 09:46:29",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661307,
+    "book": "book_417",
+    "kickoff": "2015-07-22 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-07-22 09:02:08",
+     "odds": 1.41
+    },
+    "post_ko_values": [
+     1.32,
+     1.47
+    ],
+    "post_ko_first_ts": "2015-12-21 09:57:58",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661308,
+    "book": "book_16",
+    "kickoff": "2015-07-25 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-07-25 06:19:16",
+     "odds": 2.25
+    },
+    "post_ko_values": [
+     2.15,
+     2.3
+    ],
+    "post_ko_first_ts": "2015-12-21 08:04:20",
+    "run_ids": [
+     "phaseB"
+    ]
+   },
+   {
+    "match_id": 6661308,
+    "book": "book_417",
+    "kickoff": "2015-07-25 10:00:00",
+    "pre_ko_last": {
+     "ts": "2015-07-25 09:58:10",
+     "odds": 2.35
+    },
+    "post_ko_values": [
+     2.15,
+     2.37
+    ],
+    "post_ko_first_ts": "2015-12-21 08:13:14",
+    "run_ids": [
+     "phaseB"
+    ]
+   }
+  ]
+ },
+ "season_pollution_AH_025_home": {
+  "2015-16": {
+   "matches": 1054
+  },
+  "2016-17": {
+   "matches": 1061
+  },
+  "2017-18": {
+   "matches": 952
+  },
+  "2018-19": {
+   "matches": 1102
+  },
+  "2019-20": {
+   "matches": 414
+  },
+  "2020-21": {
+   "matches": 920
+  },
+  "2021-22": {
+   "matches": 733
+  },
+  "2022-23": {
+   "matches": 477
+  },
+  "2023-24": {
+   "matches": 254
+  },
+  "2024-25": {
+   "matches": 290
+  },
+  "2025-26": {
+   "matches": 473
+  }
+ },
+ "ta_sample_verification": {
+  "rows_checked": 98472,
+  "C_ts_after_kickoff": 0,
+  "C_ts_within_1h_of_kickoff": 0,
+  "examples_bad": [],
+  "conclusion": "T-A C 抽取已過濾（C = last quote <= kickoff-1h）— "
+ }
+}

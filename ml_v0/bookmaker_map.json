@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "purpose": "Canonical bookmaker identity map — merges OddsPortal anon book_N keys with named keys (same real bookmaker). Created 2026-11-19 by Duncan, verified via OddsPortal /bookmakers/ logo id->alt mapping.",
+    "source": "OddsPortal bookmakers page (logo URL bookmaker/<id> -> alt name), fetched 2026-11-19",
+    "usage": "Analysis scripts MUST treat book_N and its named counterpart as ONE bookmaker: dedupe by (match_id, real_name), prefer the key with denser per-match time series; exclude 'average' and junk keys from consensus unless specified.",
+    "verified_pairs": "book_575=BetInAsia (DB overlap 5413/5415 matches, 2026-11-18)"
+  },
+  "anon_to_name": {
+    "book_417": "1xBet",
+    "book_43": "Betsson",
+    "book_16": "bet365",
+    "book_3": "bet-at-home",
+    "book_44": "Betfair Exchange",
+    "book_27": "888sport",
+    "book_500": "22Bet",
+    "book_550": "GGBET",
+    "book_575": "BetInAsia",
+    "book_899": "Cloudbet",
+    "book_911": "Betfury",
+    "book_909": "Bets.io",
+    "book_997": "Stake.com",
+    "book_1011": "Megapari",
+    "book_1015": "Roobet",
+    "book_573": "Melbet",
+    "book_1193": "Rainbet"
+  },
+  "real_names": [
+    "1xBet", "Betsson", "bet365", "bet-at-home", "Betfair Exchange",
+    "888sport", "22Bet", "GGBET", "BetInAsia", "Cloudbet", "Betfury",
+    "Bets.io", "Stake.com", "Megapari", "Roobet", "Melbet", "Rainbet"
+  ],
+  "junk_key_patterns": ["^[-.0-9%]+$"],
+  "average_key": "average"
+}

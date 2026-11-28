@@ -1,0 +1,24 @@
+{
+ "audit_label_ok": 18214,
+ "builder_label_ok": 18350,
+ "diff": 136,
+ "n_match_rows": 18756,
+ "n_pair_rows": 99565,
+ "pair_category_accounting": {
+  "measurable": 99565,
+  "late_entry_C": 574,
+  "line_moved": 1519,
+  "no_quote_C": 3526
+ },
+ "match_category_accounting": {
+  "measurable": 18350,
+  "late_entry_C": 27,
+  "no_quote_C": 344,
+  "line_moved": 35
+ },
+ "movement_tertiles_descriptive": {
+  "q33": 0.0,
+  "q67": 0.0,
+  "note": "descriptive starting point only; official thresholds locked in T-B"
+ }
+}

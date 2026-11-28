@@ -1,0 +1,16 @@
+{
+ "schema_version": "1.0",
+ "scheme": "nonzero_movement_abs_q50",
+ "cutoff_abs_movement": 0.15,
+ "nonzero_quantile": 0.5,
+ "quantile_method": "nearest_rank_asc_int_np_clamp",
+ "train_window": {
+  "from": "2023-08-01",
+  "to": "2024-12-31"
+ },
+ "sensitivity_tick_cut": 0.04,
+ "train_rows": 27156,
+ "train_nonzero_rows": 1999,
+ "locked_at": "2026-11-25T08:49:09+00:00",
+ "base_sample_sha256": "4bafb9ffebadae67816b60417ec7a72b05c738cc8430c802affe3e0f24ea24cf"
+}

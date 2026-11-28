@@ -1,0 +1,104 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-tc-model-a2-001",
+ "created_at": "2026-11-25T08:55:54+00:00",
+ "protocol": {
+  "n": {
+   "train": 27156,
+   "val": 22593,
+   "test": 13928
+  },
+  "windows": "T-B locked",
+  "selection": "feature-set x l2 grid on val; test once",
+  "base_rate_test": 0.4242
+ },
+ "xg_coverage": {
+  "test_rows": 13928,
+  "both_teams_have_xg": 13539,
+  "rate": 0.9721,
+  "note": "table coverage ~36% of sample overall"
+ },
+ "test_metrics": {
+  "A2(price+xG)": {
+   "n": 13928,
+   "accuracy": 0.6193,
+   "log_loss": 0.6425
+  },
+  "A0(P,C)": {
+   "n": 13928,
+   "accuracy": 0.6201,
+   "log_loss": 0.6451
+  },
+  "c_only(market_proxy)": {
+   "n": 13928,
+   "accuracy": 0.621,
+   "log_loss": 0.6451
+  }
+ },
+ "covered_subset_analysis": {
+  "n": 13539,
+  "A2_log_loss": 0.6439,
+  "A0_log_loss_same_subset": 0.6467,
+  "A2_accuracy": 0.619,
+  "A0_accuracy_same_subset": 0.6188
+ },
+ "verdict": "A2 LL 0.6425 vs A0 0.6451 -> A2 好過 A0 | xG 覆蓋子集 n=13539: A2 0.6439 vs A0 0.6467",
+ "beat_a0": true,
+ "calibration_A2_test": [
+  {
+   "bin": "0.0-0.1",
+   "n": 265,
+   "mean_pred": 0.0648,
+   "empirical_win_rate": 0.0868
+  },
+  {
+   "bin": "0.1-0.2",
+   "n": 843,
+   "mean_pred": 0.1583,
+   "empirical_win_rate": 0.1862
+  },
+  {
+   "bin": "0.2-0.3",
+   "n": 1375,
+   "mean_pred": 0.2568,
+   "empirical_win_rate": 0.2538
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 2369,
+   "mean_pred": 0.3513,
+   "empirical_win_rate": 0.3259
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 3389,
+   "mean_pred": 0.4541,
+   "empirical_win_rate": 0.4311
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 3317,
+   "mean_pred": 0.5464,
+   "empirical_win_rate": 0.5026
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 1925,
+   "mean_pred": 0.6402,
+   "empirical_win_rate": 0.5943
+  },
+  {
+   "bin": "0.7-0.8",
+   "n": 416,
+   "mean_pred": 0.7358,
+   "empirical_win_rate": 0.7572
+  },
+  {
+   "bin": "0.8-0.9",
+   "n": 29,
+   "mean_pred": 0.8171,
+   "empirical_win_rate": 0.6897
+  }
+ ],
+ "model_card": "ml_v0/ah2_model.json"
+}

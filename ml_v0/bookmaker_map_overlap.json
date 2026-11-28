@@ -1,0 +1,104 @@
+{
+ "book_417": {
+  "name": "1xBet",
+  "anon_m": 18768,
+  "named_m": 5919,
+  "overlap": 5917
+ },
+ "book_43": {
+  "name": "Betsson",
+  "anon_m": 18604,
+  "named_m": 3111,
+  "overlap": 3110
+ },
+ "book_16": {
+  "name": "bet365",
+  "anon_m": 18205,
+  "named_m": 4584,
+  "overlap": 4582
+ },
+ "book_3": {
+  "name": "bet-at-home",
+  "anon_m": 18008,
+  "named_m": 4395,
+  "overlap": 4390
+ },
+ "book_44": {
+  "name": "Betfair Exchange",
+  "anon_m": 17547,
+  "named_m": 0,
+  "overlap": 0
+ },
+ "book_27": {
+  "name": "888sport",
+  "anon_m": 16495,
+  "named_m": 3576,
+  "overlap": 3572
+ },
+ "book_500": {
+  "name": "22Bet",
+  "anon_m": 12434,
+  "named_m": 5469,
+  "overlap": 5467
+ },
+ "book_550": {
+  "name": "GGBET",
+  "anon_m": 12335,
+  "named_m": 5858,
+  "overlap": 5856
+ },
+ "book_575": {
+  "name": "BetInAsia",
+  "anon_m": 10391,
+  "named_m": 5415,
+  "overlap": 5413
+ },
+ "book_899": {
+  "name": "Cloudbet",
+  "anon_m": 3628,
+  "named_m": 2660,
+  "overlap": 2659
+ },
+ "book_911": {
+  "name": "Betfury",
+  "anon_m": 3533,
+  "named_m": 2581,
+  "overlap": 2580
+ },
+ "book_909": {
+  "name": "Bets.io",
+  "anon_m": 3334,
+  "named_m": 2031,
+  "overlap": 2030
+ },
+ "book_997": {
+  "name": "Stake.com",
+  "anon_m": 2824,
+  "named_m": 2030,
+  "overlap": 2029
+ },
+ "book_1011": {
+  "name": "Megapari",
+  "anon_m": 2746,
+  "named_m": 1971,
+  "overlap": 1970
+ },
+ "book_1015": {
+  "name": "Roobet",
+  "anon_m": 2740,
+  "named_m": 1967,
+  "overlap": 1966
+ },
+ "book_573": {
+  "name": "Melbet",
+  "anon_m": 2452,
+  "named_m": 900,
+  "overlap": 899
+ },
+ "book_1193": {
+  "name": "Rainbet",
+  "anon_m": 478,
+  "named_m": 373,
+  "overlap": 372
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "schema_version": "1.0",
+ "task_id": "ah-tc-model-a3-xgonly-001",
+ "created_at": "2026-11-25T08:57:19+00:00",
+ "protocol": {
+  "windows": "T-B locked; train/val FILTERED to xG-covered rows",
+  "test_evaluated_once": [
+   "covered subset (primary)",
+   "full set (secondary, caveat)"
+  ],
+  "n": {
+   "train_all": 27156,
+   "train_xgonly": 17352,
+   "val_all": 22593,
+   "val_xgonly": 16198,
+   "test_all": 13928,
+   "test_covered": 13539
+  }
+ },
+ "a3b_decision": {
+  "skipped": true,
+  "reason": "shotmap 自算 rolling xG 唔能擴 train 覆蓋：shotmap 有 xG 數據嘅場次 train 覆蓋 64.3%（vs rolling 表 63.9%，只 +0.4pp）— 2015–2022 舊賽季 shotmap 根本冇 xG 值（60% null 集中舊季）；val 只 +6pp（76.7%→82.7%），未達『明顯多 rows』門檻",
+  "shotmap_xg_data_coverage_by_window": {
+   "train": "2712/4217 (64.3%)",
+   "val": "2237/2705 (82.7%)",
+   "test": "1242/1243 (99.9%)"
+  }
+ },
+ "covered_subset_analysis": {
+  "n": 13539,
+  "A3_xgonly": {
+   "accuracy": 0.6158,
+   "log_loss": 0.6428
+  },
+  "A2(price+xG)": {
+   "accuracy": 0.619,
+   "log_loss": 0.6439
+  },
+  "A0(P,C)": {
+   "accuracy": 0.6188,
+   "log_loss": 0.6467
+  },
+  "c_only(market_proxy)": {
+   "accuracy": 0.6197,
+   "log_loss": 0.6467
+  }
+ },
+ "full_test_analysis_caveat": "A3 對冇 xG 場用 train-xG-only medians impute — 呢個係標注 caveat 嘅 secondary 數字，唔係 A3 嘅公平評估",
+ "full_test_metrics": {
+  "A3_xgonly_medians_impute": {
+   "accuracy": 0.6143,
+   "log_loss": 0.6427
+  },
+  "A0(P,C)": {
+   "accuracy": 0.6201,
+   "log_loss": 0.6451
+  },
+  "c_only(market_proxy)": {
+   "accuracy": 0.621,
+   "log_loss": 0.6451
+  }
+ },
+ "a2_reproduction_check": {
+  "reproduced_ta2_full_test_LL": 0.6425,
+  "ok": true
+ },
+ "verdict": "xG 覆蓋子集 n=13539: A3 0.6428 vs A2 0.6439 vs A0 0.6467 -> A3 好過 A2",
+ "a3_beats_a2_on_subset": true,
+ "diagnostics": {
+  "rows_by_window": {
+   "train": {
+    "all": 27156,
+    "xg_covered": 17352
+   },
+   "val": {
+    "all": 22593,
+    "xg_covered": 16198
+   },
+   "test": {
+    "all": 13928,
+    "xg_covered": 13539
+   }
+  },
+  "train_season_shift": {
+   "2024-25": {
+    "all": 9901,
+    "xg_covered": 5859,
+    "all_prop": 0.3646,
+    "covered_prop": 0.3377
+   },
+   "2023-24": {
+    "all": 17255,
+    "xg_covered": 11493,
+    "all_prop": 0.6354,
+    "covered_prop": 0.6623
+   }
+  },
+  "train_league_shift_top": {
+   "UEL": {
+    "all": 1555,
+    "xg_covered": 937,
+    "all_prop": 0.0573,
+    "covered_prop": 0.054
+   },
+   "UECL": {
+    "all": 1972,
+    "xg_covered": 463,
+    "all_prop": 0.0726,
+    "covered_prop": 0.0267
+   },
+   "UCL": {
+    "all": 1509,
+    "xg_covered": 1139,
+    "all_prop": 0.0556,
+    "covered_prop": 0.0656
+   },
+   "Serie A": {
+    "all": 3798,
+    "xg_covered": 3702,
+    "all_prop": 0.1399,
+    "covered_prop": 0.2133
+   },
+   "Premier League": {
+    "all": 3734,
+    "xg_covered": 3645,
+    "all_prop": 0.1375,
+    "covered_prop": 0.2101
+   },
+   "Ligue 1": {
+    "all": 1850,
+    "xg_covered": 1812,
+    "all_prop": 0.0681,
+    "covered_prop": 0.1044
+   },
+   "La Liga": {
+    "all": 3575,
+    "xg_covered": 3480,
+    "all_prop": 0.1316,
+    "covered_prop": 0.2006
+   },
+   "K League 1": {
+    "all": 193,
+    "xg_covered": 0,
+    "all_prop": 0.0071,
+    "covered_prop": 0.0
+   },
+   "FA Cup": {
+    "all": 1557,
+    "xg_covered": 0,
+    "all_prop": 0.0573,
+    "covered_prop": 0.0
+   },
+   "EFL Cup": {
+    "all": 1056,
+    "xg_covered": 0,
+    "all_prop": 0.0389,
+    "covered_prop": 0.0
+   },
+   "DFB Pokal": {
+    "all": 25,
+    "xg_covered": 0,
+    "all_prop": 0.0009,
+    "covered_prop": 0.0
+   },
+   "Coupe de France": {
+    "all": 5,
+    "xg_covered": 0,
+    "all_prop": 0.0002,
+    "covered_prop": 0.0
+   }
+  }
+ },
+ "model_card": "ml_v0/ah3_model.json"
+}
