@@ -25,7 +25,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run non-interactive tests
-        run: |
-          python tests/test_leagues.py
-          python tests/test_api.py
-          python tests/test_web_search.py
+        run: python -m pytest tests/ -q
