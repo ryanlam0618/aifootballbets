@@ -14,7 +14,7 @@
       "match_id": "soccer_epl:1001",
       "market": "1X2",
       "selection": "Home",
-      "odds": 2.2,
+      "odds": 2.55,
       "source": "fixture",
       "source_quality": "real_odds"
     },
@@ -22,7 +22,7 @@
       "match_id": "soccer_epl:1001",
       "market": "1X2",
       "selection": "Draw",
-      "odds": 3.4,
+      "odds": 3.35,
       "source": "fixture",
       "source_quality": "real_odds"
     },
@@ -30,7 +30,7 @@
       "match_id": "soccer_epl:1001",
       "market": "1X2",
       "selection": "Away",
-      "odds": 3.1,
+      "odds": 3.15,
       "source": "fixture",
       "source_quality": "real_odds"
     }
