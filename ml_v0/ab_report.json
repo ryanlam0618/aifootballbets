@@ -1,0 +1,194 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261202-ah-ab-combo-001",
+ "created_at": "2026-12-02T04:20:00+08:00",
+ "design": "兩階段 A×B：A = multiclass movement 分類（follow/neutral/fade，P/C+xG+book 特徵，balanced）→ B = 真實走勢→結算 3×3 Laplace 表（train+val）→ P(k)=Σ P_A(s)·P_B(k|s)；對比 A2 direct 同 c_only market proxy；backtest EV>0 flat 100",
+ "model_A": {
+  "test_macro_LL": 0.1091,
+  "per_class": {
+   "follow_home": {
+    "n_true": 128,
+    "recall": 1.0,
+    "precision": 0.8828
+   },
+   "neutral": {
+    "n_true": 13426,
+    "recall": 0.9981,
+    "precision": 0.9987
+   },
+   "fade_home": {
+    "n_true": 374,
+    "recall": 0.9519,
+    "precision": 0.978
+   }
+  },
+  "l2": 0.0001,
+  "note": "A 幾乎完美分類 movement（follow recall 1.0 / fade 0.952）— 因為 label 本身係 P/C 嘅確定函數（movement=C−P，cutoff 0.15），屬設計內預期"
+ },
+ "model_B": {
+  "P_B_k_given_s": {
+   "follow_home": {
+    "win": 0.445235,
+    "half_loss": 0.197724,
+    "full_loss": 0.357041
+   },
+   "neutral": {
+    "win": 0.457546,
+    "half_loss": 0.215265,
+    "full_loss": 0.327188
+   },
+   "fade_home": {
+    "win": 0.314014,
+    "half_loss": 0.217128,
+    "full_loss": 0.468858
+   }
+  },
+  "marginal": {
+   "win": 0.454059,
+   "half_loss": 0.215039,
+   "full_loss": 0.330901
+  },
+  "estimation_rows": 49749,
+  "note": "fade_home→win 0.314 vs marginal 0.454；test 實測 fade 勝率 0.307 — 方向喺 test 成立"
+ },
+ "combine": {
+  "three_class_LL": {
+   "combined_AxB": 1.0765,
+   "marginal_P_k_baseline": 1.0772,
+   "note": "3-class = win/half_loss/full_loss; A2 direct 係 binary 冇 3-class 拆分，headline 比較用下面 binary win-LL"
+  },
+  "binary_win_LL": {
+   "combined_AxB": 0.6815,
+   "A2_direct": 0.6425,
+   "c_only(market_proxy)": 0.6451
+  },
+  "verdict_LL": "combined 0.6815 差過 A2 direct 0.6425 同 c_only 0.6451 — A×B 分解（3 桶走勢條件化）喪失 A2 直接用連續 C/P 價嘅資訊；3-class LL 1.0765 vs marginal 1.0772 — A×B 相對 marginal 基線只有 +0.0007"
+ },
+ "backtest": {
+  "schema_version": "1.0",
+  "created_at": "2026-12-01T20:08:07+00:00",
+  "rule": "EV>0 flat 100, home -0.25 at T-6h quote (P_odds), test window only",
+  "n_test_rows": 13928,
+  "combined_AxB": {
+   "overall": {
+    "label": "A×B combined, all books",
+    "n_bets": 5466,
+    "staked": 546600.0,
+    "pnl": -65297.0,
+    "roi": -0.1195,
+    "wins": 1534,
+    "by_book": {
+     "book_500": 504,
+     "book_550": 499,
+     "book_44": 163,
+     "book_899": 490,
+     "book_1011": 506,
+     "book_575": 427,
+     "book_573": 472,
+     "book_909": 473,
+     "book_1193": 173,
+     "book_43": 348,
+     "book_417": 514,
+     "book_16": 533,
+     "book_997": 364
+    }
+   },
+   "by_group": {
+    "bet365": {
+     "label": "A×B bet365",
+     "n_bets": 533,
+     "staked": 53300.0,
+     "pnl": -5075.0,
+     "roi": -0.0952,
+     "wins": 150,
+     "by_book": {
+      "book_16": 533
+     }
+    },
+    "BIA(sharp)": {
+     "label": "A×B BIA(sharp)",
+     "n_bets": 427,
+     "staked": 42700.0,
+     "pnl": -1981.0,
+     "roi": -0.0464,
+     "wins": 131,
+     "by_book": {
+      "book_575": 427
+     }
+    },
+    "others": {
+     "label": "A×B others",
+     "n_bets": 4506,
+     "staked": 450600.0,
+     "pnl": -58241.0,
+     "roi": -0.1293,
+     "wins": 1253,
+     "by_book": {
+      "book_500": 504,
+      "book_550": 499,
+      "book_44": 163,
+      "book_899": 490,
+      "book_1011": 506,
+      "book_573": 472,
+      "book_909": 473,
+      "book_1193": 173,
+      "book_43": 348,
+      "book_417": 514,
+      "book_997": 364
+     }
+    }
+   }
+  },
+  "A2_direct_approx": {
+   "overall": {
+    "label": "A2-direct EV (approx split), all books",
+    "n_bets": 3430,
+    "staked": 343000.0,
+    "pnl": -28015.0,
+    "roi": -0.0817
+   },
+   "by_group": {
+    "bet365": {
+     "label": "A2 bet365",
+     "n_bets": 299,
+     "staked": 29900.0,
+     "pnl": -2400.0,
+     "roi": -0.0803
+    },
+    "BIA(sharp)": {
+     "label": "A2 BIA(sharp)",
+     "n_bets": 260,
+     "staked": 26000.0,
+     "pnl": -1826.0,
+     "roi": -0.0702
+    },
+    "others": {
+     "label": "A2 others",
+     "n_bets": 2871,
+     "staked": 287100.0,
+     "pnl": -23789.0,
+     "roi": -0.0829
+    }
+   }
+  },
+  "limitations": [
+   "test 非零變動得 128(follow)+374(fade) 場 — EV>0 訊號極稀疏",
+   "快照語義 last-quote<=T（T-6h 報價），無執行層、無滑價/手續費",
+   "A2-direct 嘅 P(half)/P(loss) 係用 B neutral 比例近似拆分 — 非精確",
+   "唔承諾正 ROI；樣本內結果唔代表未來"
+  ]
+ },
+ "limitations": [
+  "test 非零變動極稀疏：follow 128 + fade 374 場（新樣本 1767+3015 全樣本，test 更少）",
+  "快照語義 last-quote<=T（T-6h 報價）；無執行層、無滑價/手續費/限注",
+  "A2-direct backtest 嘅 P(half)/P(loss) 係 B neutral 比例近似",
+  "唔承諾正 ROI；樣本內結果唔代表未來"
+ ],
+ "verdict": [
+  "1. Model A 分類近乎完美（by construction — label 係特徵嘅確定函數）",
+  "2. Model B 條件表方向喺 test 成立（fade 0.307 vs 表 0.314）",
+  "3. 但 A×B 組合 LL 0.6815 差過 A2 direct 0.6425 — 兩階段分解冇增值，3 桶走勢條件化丟失連續價格資訊",
+  "4. Backtest 全組負 ROI（A×B overall -11.95%；bet365 -9.52% / BIA -4.64% / others -12.93%；A2-direct approx -8.17%）— EV>0 門檻下嘅注組喺 test 窗口虧損，BIA(sharp) 輸最少（sharp 價最有效率）",
+  "5. 總結論：兩階段 A×B 冇超越 A2 direct，回測亦無正 ROI — 兩階段路線到目前為止唔值得再投資；與 A0-A3 一致支持『對市場收市價冇易食 edge』"
+ ]
+}

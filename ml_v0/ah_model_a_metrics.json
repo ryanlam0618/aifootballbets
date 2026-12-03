@@ -1,0 +1,56 @@
+{
+ "test_macro_ll": 0.1091,
+ "test_per_class": {
+  "follow_home": {
+   "n_true": 128,
+   "recall": 1.0,
+   "precision": 0.8828
+  },
+  "neutral": {
+   "n_true": 13426,
+   "recall": 0.9981,
+   "precision": 0.9987
+  },
+  "fade_home": {
+   "n_true": 374,
+   "recall": 0.9519,
+   "precision": 0.978
+  }
+ },
+ "test_confusion": {
+  "neutral->neutral": 13401,
+  "fade_home->fade_home": 356,
+  "fade_home->neutral": 18,
+  "follow_home->follow_home": 128,
+  "neutral->follow_home": 17,
+  "neutral->fade_home": 8
+ },
+ "val_grid": [
+  [
+   0.1336,
+   0.0001
+  ],
+  [
+   0.4003,
+   0.001
+  ],
+  [
+   0.6628,
+   0.01
+  ],
+  [
+   0.8461,
+   0.1
+  ],
+  [
+   1.0217,
+   1.0
+  ]
+ ],
+ "l2_chosen": 0.0001,
+ "n": {
+  "train": 27156,
+  "val": 22593,
+  "test": 13928
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-01T20:06:15+00:00",
+ "n_test_rows": 13928,
+ "three_class_LL": {
+  "combined_AxB": 1.0765,
+  "marginal_P_k_baseline": 1.0772,
+  "note": "3-class = win/half_loss/full_loss; A2 direct 係 binary 冇 3-class 拆分，headline 比較用下面 binary win-LL"
+ },
+ "binary_win_LL_headline": {
+  "combined_AxB": 0.6815,
+  "A2_direct": 0.6425,
+  "c_only(market_proxy)": 0.6451
+ },
+ "P_B_table_used": {
+  "follow_home": {
+   "win": 0.445235,
+   "half_loss": 0.197724,
+   "full_loss": 0.357041
+  },
+  "neutral": {
+   "win": 0.457546,
+   "half_loss": 0.215265,
+   "full_loss": 0.327188
+  },
+  "fade_home": {
+   "win": 0.314014,
+   "half_loss": 0.217128,
+   "full_loss": 0.468858
+  }
+ },
+ "mean_P_win": {
+  "combined": 0.4469,
+  "A2": 0.4487,
+  "c_only": 0.4574
+ }
+}

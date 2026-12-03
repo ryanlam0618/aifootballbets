@@ -1,0 +1,69 @@
+{
+ "schema_version": "1.0",
+ "model": "A_multiclass_movement",
+ "classes": [
+  "follow_home",
+  "neutral",
+  "fade_home"
+ ],
+ "features": [
+  "P_odds",
+  "C_odds",
+  "home_xg_for",
+  "home_xg_against",
+  "away_xg_for",
+  "away_xg_against",
+  "has_xg_home",
+  "has_xg_away",
+  "book_oh_book_1011",
+  "book_oh_book_1193",
+  "book_oh_book_16",
+  "book_oh_book_27",
+  "book_oh_book_417",
+  "book_oh_book_43",
+  "book_oh_book_44",
+  "book_oh_book_500",
+  "book_oh_book_550",
+  "book_oh_book_573",
+  "book_oh_book_575",
+  "book_oh_book_899",
+  "book_oh_book_909"
+ ],
+ "class_weight": "balanced",
+ "scaler_note": "raw features (no standardisation — lbfgs multinomial handles scale; monotone prices)",
+ "l2": 0.0001,
+ "val_grid_macroLL": [
+  [
+   0.1336,
+   0.0001
+  ],
+  [
+   0.4003,
+   0.001
+  ],
+  [
+   0.6628,
+   0.01
+  ],
+  [
+   0.8461,
+   0.1
+  ],
+  [
+   1.0217,
+   1.0
+  ]
+ ],
+ "fit_rows": {
+  "train": 27156,
+  "refit_train_plus_val": 49749
+ },
+ "medians_train_xgonly_impute": {
+  "home_xg_for": 1.3674,
+  "home_xg_against": 1.4156,
+  "away_xg_for": 1.39327,
+  "away_xg_against": 1.403175
+ },
+ "seed": 20261125,
+ "created_at": "2026-12-01T20:00:08+00:00"
+}

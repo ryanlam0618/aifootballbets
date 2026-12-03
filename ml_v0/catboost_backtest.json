@@ -1,0 +1,46 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-03T12:11:27+00:00",
+ "model": "CatBoost G2 (price+xG+book+movement), refit with val-chosen params",
+ "rule": "EV>0 flat 100, T-6h quote, test window only",
+ "split_approximation": "P(half)/P(loss) via B-table neutral ratios (documented approximation)",
+ "overall": {
+  "label": "CatBoost G2, all books",
+  "n_bets": 2983,
+  "staked": 298300.0,
+  "pnl": -4385.0,
+  "roi": -0.0147,
+  "wins": 1347
+ },
+ "by_group": {
+  "bet365": {
+   "label": "CatBoost G2 bet365",
+   "n_bets": 262,
+   "staked": 26200.0,
+   "pnl": -60.0,
+   "roi": -0.0023,
+   "wins": 121
+  },
+  "BIA(sharp)": {
+   "label": "CatBoost G2 BIA(sharp)",
+   "n_bets": 227,
+   "staked": 22700.0,
+   "pnl": -673.0,
+   "roi": -0.0296,
+   "wins": 99
+  },
+  "others": {
+   "label": "CatBoost G2 others",
+   "n_bets": 2494,
+   "staked": 249400.0,
+   "pnl": -3652.0,
+   "roi": -0.0146,
+   "wins": 1127
+  }
+ },
+ "limitations": [
+  "無執行層/滑價/手續費/限注；快照語義 last-quote<=T-6h",
+  "P(half)/P(loss) 拆分係近似",
+  "唔承諾正 ROI；樣本內結果唔代表未來"
+ ]
+}

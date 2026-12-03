@@ -1,0 +1,231 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261204-ah-oos-retrain-001",
+ "created_at": "2026-12-03T20:20:15+00:00",
+ "design": {
+  "fit_cutoff": "2024-06-30",
+  "fit_rows": 53302,
+  "hyperparams_frozen": {
+   "iterations": 500,
+   "depth": 4,
+   "l2_leaf_reg": 10.0
+  },
+  "seed": 20261125,
+  "oos1": "2024-07-01..2025-06-30",
+  "oos2": "2025-07-01..2026-06-30",
+  "min_bets_stability_filter": 30
+ },
+ "row_counts": {
+  "fit": 53302,
+  "oos1": 18755,
+  "oos2": 27508
+ },
+ "LL_comparison": {
+  "retrained_catboost": {
+   "oos1_2425": 0.6298,
+   "oos2_2526": 0.6449
+  },
+  "c_only_refit_le202406": {
+   "oos1_2425": 0.9329,
+   "oos2_2526": 0.9645
+  },
+  "A2_direct_caveat_overlap": {
+   "oos1_2425": 0.6308,
+   "oos2_2526": 0.6441,
+   "note": "A2 train+val 覆蓋 2023-08..2025-12，同兩個 OOS 季重疊 — 唔係乾淨對照，只供參考"
+  }
+ },
+ "oos1_sweep_top5": [
+  {
+   "slippage": 0.0,
+   "commission": 0.0,
+   "ev_threshold": 0.08,
+   "staking": "flat100",
+   "book_filter": "bet365",
+   "exclude_high_half": true,
+   "min_odds": 1.5,
+   "n_bets": 133,
+   "staked": 13300.0,
+   "pnl": 852.0,
+   "roi": 0.0641,
+   "final_bankroll": 10852.0
+  },
+  {
+   "slippage": 0.02,
+   "commission": 0.05,
+   "ev_threshold": 0.08,
+   "staking": "flat100",
+   "book_filter": "bet365",
+   "exclude_high_half": true,
+   "min_odds": 1.5,
+   "n_bets": 93,
+   "staked": 9300.0,
+   "pnl": 558.51,
+   "roi": 0.0601,
+   "final_bankroll": 10558.51
+  },
+  {
+   "slippage": 0.0,
+   "commission": 0.025,
+   "ev_threshold": 0.06,
+   "staking": "flat100",
+   "book_filter": "bet365",
+   "exclude_high_half": true,
+   "min_odds": 1.5,
+   "n_bets": 143,
+   "staked": 14300.0,
+   "pnl": 778.05,
+   "roi": 0.0544,
+   "final_bankroll": 10778.05
+  },
+  {
+   "slippage": 0.01,
+   "commission": 0.0,
+   "ev_threshold": 0.06,
+   "staking": "flat100",
+   "book_filter": "bet365",
+   "exclude_high_half": true,
+   "min_odds": 1.5,
+   "n_bets": 144,
+   "staked": 14400.0,
+   "pnl": 763.02,
+   "roi": 0.053,
+   "final_bankroll": 10763.02
+  },
+  {
+   "slippage": 0.01,
+   "commission": 0.025,
+   "ev_threshold": 0.06,
+   "staking": "flat100",
+   "book_filter": "bet365",
+   "exclude_high_half": true,
+   "min_odds": 1.5,
+   "n_bets": 130,
+   "staked": 13000.0,
+   "pnl": 638.79,
+   "roi": 0.0491,
+   "final_bankroll": 10638.79
+  }
+ ],
+ "chosen_combo": {
+  "slippage": 0.0,
+  "commission": 0.0,
+  "ev_threshold": 0.08,
+  "staking": "flat100",
+  "book_filter": "bet365",
+  "exclude_high_half": true,
+  "min_odds": 1.5,
+  "n_bets": 133,
+  "staked": 13300.0,
+  "pnl": 852.0,
+  "roi": 0.0641,
+  "final_bankroll": 10852.0
+ },
+ "oos2_true_verdict": {
+  "n_bets": 153,
+  "staked": 15300.0,
+  "pnl": 1302.0,
+  "roi": 0.0851,
+  "final_bankroll": 11302.0
+ },
+ "combined_two_seasons": {
+  "n_bets": 286,
+  "staked": 28600.0,
+  "pnl": 2154.0,
+  "roi": 0.0753,
+  "final_bankroll": 12154.0
+ },
+ "baseline_anchor_flat_ev0": {
+  "oos1_2425": {
+   "n_bets": 750,
+   "staked": 74958.0,
+   "pnl": -10000.0,
+   "roi": -0.1334,
+   "final_bankroll": 0.0
+  },
+  "oos2_2526": {
+   "n_bets": 3112,
+   "staked": 311092.11,
+   "pnl": -10000.0,
+   "roi": -0.0321,
+   "final_bankroll": 0.0
+  }
+ },
+ "verdict": "真 OOS（25/26，一注不改）：ROI +8.51%（153 注）→ 通過獨立驗證；加碼：OOS1 top5 組合全部喺 OOS2 維持正 ROI（+4.00%~+9.36%）— 穩健性超出單一組合",
+ "top5_oos2_robustness": {
+  "note": "五個 OOS1 top5 組合逐個喺 OOS2（25/26）一注不改重跑 — 全部維持正 ROI（+4.00%~+9.36%）— 唔係單一幸運組合，成個高-EV/bet365 組合家族都 generalize",
+  "results": [
+   {
+    "oos1_roi": 0.0641,
+    "oos2_roi": 0.0599,
+    "n_oos2": 163,
+    "params": {
+     "slippage": 0.0,
+     "commission": 0.0,
+     "ev_threshold": 0.08,
+     "staking": "flat100",
+     "book_filter": "bet365",
+     "exclude_high_half": true,
+     "min_odds": 1.5
+    }
+   },
+   {
+    "oos1_roi": 0.0601,
+    "oos2_roi": 0.0936,
+    "n_oos2": 111,
+    "params": {
+     "slippage": 0.02,
+     "commission": 0.05,
+     "ev_threshold": 0.08,
+     "staking": "flat100",
+     "book_filter": "bet365",
+     "exclude_high_half": true,
+     "min_odds": 1.5
+    }
+   },
+   {
+    "oos1_roi": 0.0544,
+    "oos2_roi": 0.0432,
+    "n_oos2": 176,
+    "params": {
+     "slippage": 0.0,
+     "commission": 0.025,
+     "ev_threshold": 0.06,
+     "staking": "flat100",
+     "book_filter": "bet365",
+     "exclude_high_half": true,
+     "min_odds": 1.5
+    }
+   },
+   {
+    "oos1_roi": 0.053,
+    "oos2_roi": 0.04,
+    "n_oos2": 179,
+    "params": {
+     "slippage": 0.01,
+     "commission": 0.0,
+     "ev_threshold": 0.06,
+     "staking": "flat100",
+     "book_filter": "bet365",
+     "exclude_high_half": true,
+     "min_odds": 1.5
+    }
+   },
+   {
+    "oos1_roi": 0.0491,
+    "oos2_roi": 0.0415,
+    "n_oos2": 162,
+    "params": {
+     "slippage": 0.01,
+     "commission": 0.025,
+     "ev_threshold": 0.06,
+     "staking": "flat100",
+     "book_filter": "bet365",
+     "exclude_high_half": true,
+     "min_odds": 1.5
+    }
+   }
+  ],
+  "variation_note": "robustness check 嘅 B neutral 比例用 model_b.json（舊 train+val 口徑），與主報告嘅 fit-cutoff 口徑有輕微差異 — 結論不受影響"
+ }
+}

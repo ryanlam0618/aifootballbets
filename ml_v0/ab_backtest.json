@@ -1,0 +1,114 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-01T20:08:07+00:00",
+ "rule": "EV>0 flat 100, home -0.25 at T-6h quote (P_odds), test window only",
+ "n_test_rows": 13928,
+ "combined_AxB": {
+  "overall": {
+   "label": "A×B combined, all books",
+   "n_bets": 5466,
+   "staked": 546600.0,
+   "pnl": -65297.0,
+   "roi": -0.1195,
+   "wins": 1534,
+   "by_book": {
+    "book_500": 504,
+    "book_550": 499,
+    "book_44": 163,
+    "book_899": 490,
+    "book_1011": 506,
+    "book_575": 427,
+    "book_573": 472,
+    "book_909": 473,
+    "book_1193": 173,
+    "book_43": 348,
+    "book_417": 514,
+    "book_16": 533,
+    "book_997": 364
+   }
+  },
+  "by_group": {
+   "bet365": {
+    "label": "A×B bet365",
+    "n_bets": 533,
+    "staked": 53300.0,
+    "pnl": -5075.0,
+    "roi": -0.0952,
+    "wins": 150,
+    "by_book": {
+     "book_16": 533
+    }
+   },
+   "BIA(sharp)": {
+    "label": "A×B BIA(sharp)",
+    "n_bets": 427,
+    "staked": 42700.0,
+    "pnl": -1981.0,
+    "roi": -0.0464,
+    "wins": 131,
+    "by_book": {
+     "book_575": 427
+    }
+   },
+   "others": {
+    "label": "A×B others",
+    "n_bets": 4506,
+    "staked": 450600.0,
+    "pnl": -58241.0,
+    "roi": -0.1293,
+    "wins": 1253,
+    "by_book": {
+     "book_500": 504,
+     "book_550": 499,
+     "book_44": 163,
+     "book_899": 490,
+     "book_1011": 506,
+     "book_573": 472,
+     "book_909": 473,
+     "book_1193": 173,
+     "book_43": 348,
+     "book_417": 514,
+     "book_997": 364
+    }
+   }
+  }
+ },
+ "A2_direct_approx": {
+  "overall": {
+   "label": "A2-direct EV (approx split), all books",
+   "n_bets": 3430,
+   "staked": 343000.0,
+   "pnl": -28015.0,
+   "roi": -0.0817
+  },
+  "by_group": {
+   "bet365": {
+    "label": "A2 bet365",
+    "n_bets": 299,
+    "staked": 29900.0,
+    "pnl": -2400.0,
+    "roi": -0.0803
+   },
+   "BIA(sharp)": {
+    "label": "A2 BIA(sharp)",
+    "n_bets": 260,
+    "staked": 26000.0,
+    "pnl": -1826.0,
+    "roi": -0.0702
+   },
+   "others": {
+    "label": "A2 others",
+    "n_bets": 2871,
+    "staked": 287100.0,
+    "pnl": -23789.0,
+    "roi": -0.0829
+   }
+  }
+ },
+ "limitations": [
+  "test 非零變動得 128(follow)+374(fade) 場 — EV>0 訊號極稀疏",
+  "快照語義 last-quote<=T（T-6h 報價），無執行層、無滑價/手續費",
+  "A2-direct 嘅 P(half)/P(loss) 係用 B neutral 比例近似拆分 — 非精確",
+  "唔承諾正 ROI；樣本內結果唔代表未來"
+ ]
+}

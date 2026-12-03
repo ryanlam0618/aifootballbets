@@ -1,0 +1,258 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261203-ah-catboost-final-001",
+ "created_at": "2026-12-03T12:08:40+00:00",
+ "target": "binary home −0.25 win (settlement=='win')",
+ "windows": "T-B locked (train 2023-08..2024-12 / val 2025 / test 2026-01..06)",
+ "grid": {
+  "iterations": [
+   500,
+   1000
+  ],
+  "depth": [
+   4,
+   6
+  ],
+  "l2_leaf_reg": [
+   3.0,
+   10.0
+  ]
+ },
+ "best_params": {
+  "G1_base": {
+   "params": {
+    "iterations": 500,
+    "depth": 4,
+    "l2_leaf_reg": 10.0
+   },
+   "val_ll": 0.6467
+  },
+  "G2_movement": {
+   "params": {
+    "iterations": 500,
+    "depth": 4,
+    "l2_leaf_reg": 10.0
+   },
+   "val_ll": 0.6447
+  }
+ },
+ "val_grid_detail": {
+  "G1_base": [
+   [
+    0.6467,
+    {
+     "iterations": 500,
+     "depth": 4,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6486,
+    {
+     "iterations": 500,
+     "depth": 4,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6606,
+    {
+     "iterations": 500,
+     "depth": 6,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6623,
+    {
+     "iterations": 1000,
+     "depth": 4,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6639,
+    {
+     "iterations": 500,
+     "depth": 6,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6662,
+    {
+     "iterations": 1000,
+     "depth": 4,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6887,
+    {
+     "iterations": 1000,
+     "depth": 6,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6982,
+    {
+     "iterations": 1000,
+     "depth": 6,
+     "l2_leaf_reg": 3.0
+    }
+   ]
+  ],
+  "G2_movement": [
+   [
+    0.6447,
+    {
+     "iterations": 500,
+     "depth": 4,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6521,
+    {
+     "iterations": 500,
+     "depth": 4,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6561,
+    {
+     "iterations": 500,
+     "depth": 6,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6589,
+    {
+     "iterations": 1000,
+     "depth": 4,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.6656,
+    {
+     "iterations": 500,
+     "depth": 6,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6752,
+    {
+     "iterations": 1000,
+     "depth": 4,
+     "l2_leaf_reg": 3.0
+    }
+   ],
+   [
+    0.6854,
+    {
+     "iterations": 1000,
+     "depth": 6,
+     "l2_leaf_reg": 10.0
+    }
+   ],
+   [
+    0.7015,
+    {
+     "iterations": 1000,
+     "depth": 6,
+     "l2_leaf_reg": 3.0
+    }
+   ]
+  ]
+ },
+ "test_metrics": {
+  "G1_base": {
+   "LL": 0.6328,
+   "acc": 0.6484
+  },
+  "G2_movement": {
+   "LL": 0.6306,
+   "acc": 0.6533
+  },
+  "A2_logistic_recorded": {
+   "LL": 0.6425,
+   "acc": 0.6193,
+   "key": "A2(price+xG)"
+  },
+  "c_only_recorded": {
+   "n": 13928,
+   "accuracy": 0.621,
+   "log_loss": 0.6451
+  },
+  "n_test": 13928
+ },
+ "paired_bootstrap_G2_vs_G1": {
+  "point_LL_diff_G2_minus_G1": -0.002218,
+  "ci95": [
+   -0.003018,
+   -0.001416
+  ],
+  "p_two_sided_estimate": 0.0,
+  "n_boot": 10000,
+  "interpretation": "CI 唔包 0 且 <0 → movement 有額外價值"
+ },
+ "G1_vs_A2_context": {
+  "note": "A2 recorded LL 為 aggregate；per-row A2 預測無存檔 — G1 vs A2 用 aggregate LL 差比較（無 bootstrap）",
+  "G1_LL": 0.6328,
+  "A2_LL": 0.6425,
+  "diff_G1_minus_A2": -0.0097
+ },
+ "backtest": {
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T12:11:27+00:00",
+  "model": "CatBoost G2 (price+xG+book+movement), refit with val-chosen params",
+  "rule": "EV>0 flat 100, T-6h quote, test window only",
+  "split_approximation": "P(half)/P(loss) via B-table neutral ratios (documented approximation)",
+  "overall": {
+   "label": "CatBoost G2, all books",
+   "n_bets": 2983,
+   "staked": 298300.0,
+   "pnl": -4385.0,
+   "roi": -0.0147,
+   "wins": 1347
+  },
+  "by_group": {
+   "bet365": {
+    "label": "CatBoost G2 bet365",
+    "n_bets": 262,
+    "staked": 26200.0,
+    "pnl": -60.0,
+    "roi": -0.0023,
+    "wins": 121
+   },
+   "BIA(sharp)": {
+    "label": "CatBoost G2 BIA(sharp)",
+    "n_bets": 227,
+    "staked": 22700.0,
+    "pnl": -673.0,
+    "roi": -0.0296,
+    "wins": 99
+   },
+   "others": {
+    "label": "CatBoost G2 others",
+    "n_bets": 2494,
+    "staked": 249400.0,
+    "pnl": -3652.0,
+    "roi": -0.0146,
+    "wins": 1127
+   }
+  },
+  "limitations": [
+   "無執行層/滑價/手續費/限注；快照語義 last-quote<=T-6h",
+   "P(half)/P(loss) 拆分係近似",
+   "唔承諾正 ROI；樣本內結果唔代表未來"
+  ]
+ },
+ "verdict": "movement 連續值額外 LL 增益 = +0.0022（G1 0.6328 → G2 0.6306）；bootstrap CI 唔包 0 且 <0 → movement 有額外價值（p≈0.0）。G1 vs A2：0.6328 vs 0.6425（GBM vs logistic 本身差異 G1 好）。",
+ "seed": 20261125
+}
