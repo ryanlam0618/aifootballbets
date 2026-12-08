@@ -1,0 +1,505 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261205-ah-anybook-t6h-001",
+ "created_at": "2026-12-05T14:38:51+00:00",
+ "spec": "pre-registered: universe >=1 book; signal=median consensus (EV); execution=best available price; locked combo EV>=0.08/min odds 1.5/excl p_half>0.25/flat 100/slip 0/comm 0",
+ "coverage": {
+  "oos1_matches": 18755,
+  "oos2_matches": 27508,
+  "matches_with_ge1_book": 5572
+ },
+ "settlement_cross_check_mismatches": 0,
+ "oos1_confirmation_best_exec": {
+  "label": "OOS1 confirmation (anybook, best exec)",
+  "n_bets": 975,
+  "staked": 97500.0,
+  "pnl": 11355.0,
+  "roi": 0.1165,
+  "final_bankroll": 21355.0,
+  "per_book": {
+   "book_417": {
+    "n": 275,
+    "pnl": 6319.0
+   },
+   "book_16": {
+    "n": 203,
+    "pnl": -1916.0
+   },
+   "book_575": {
+    "n": 181,
+    "pnl": 283.0
+   },
+   "book_43": {
+    "n": 126,
+    "pnl": 6939.0
+   },
+   "book_27": {
+    "n": 80,
+    "pnl": 2704.0
+   },
+   "book_899": {
+    "n": 48,
+    "pnl": -336.0
+   },
+   "book_550": {
+    "n": 39,
+    "pnl": -2422.0
+   },
+   "book_44": {
+    "n": 23,
+    "pnl": -216.0
+   }
+  }
+ },
+ "oos2_primary_best_exec": {
+  "label": "OOS2 primary (anybook, best exec)",
+  "n_bets": 1563,
+  "staked": 156300.0,
+  "pnl": 19446.0,
+  "roi": 0.1244,
+  "final_bankroll": 29446.0,
+  "per_book": {
+   "book_575": {
+    "n": 410,
+    "pnl": -2352.0
+   },
+   "book_16": {
+    "n": 320,
+    "pnl": 6770.0
+   },
+   "book_43": {
+    "n": 307,
+    "pnl": 4199.0
+   },
+   "book_899": {
+    "n": 224,
+    "pnl": 3237.0
+   },
+   "book_44": {
+    "n": 134,
+    "pnl": 10243.0
+   },
+   "book_417": {
+    "n": 63,
+    "pnl": -5650.0
+   },
+   "book_997": {
+    "n": 48,
+    "pnl": -2350.0
+   },
+   "book_1011": {
+    "n": 35,
+    "pnl": 6999.0
+   },
+   "book_909": {
+    "n": 11,
+    "pnl": -1100.0
+   },
+   "book_573": {
+    "n": 11,
+    "pnl": -550.0
+   }
+  }
+ },
+ "oos2_primary_ci95": [
+  0.0657,
+  0.1824
+ ],
+ "n_ok": true,
+ "sensitivity_posthoc": {
+  "marked": "POST-HOC — 唔係 pre-registered verdict 一部分",
+  "ev_0.06": {
+   "oos1": {
+    "label": "OOS1 EV>=0.06",
+    "n_bets": 1184,
+    "staked": 118400.0,
+    "pnl": 9904.0,
+    "roi": 0.0836,
+    "final_bankroll": 19904.0,
+    "per_book": {
+     "book_417": {
+      "n": 330,
+      "pnl": 4511.0
+     },
+     "book_16": {
+      "n": 240,
+      "pnl": -2496.0
+     },
+     "book_575": {
+      "n": 223,
+      "pnl": 2615.0
+     },
+     "book_43": {
+      "n": 150,
+      "pnl": 6315.0
+     },
+     "book_27": {
+      "n": 80,
+      "pnl": 2704.0
+     },
+     "book_899": {
+      "n": 65,
+      "pnl": -650.0
+     },
+     "book_550": {
+      "n": 55,
+      "pnl": -4022.0
+     },
+     "book_44": {
+      "n": 41,
+      "pnl": 927.0
+     }
+    }
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.06",
+    "n_bets": 1811,
+    "staked": 181100.0,
+    "pnl": 21195.0,
+    "roi": 0.117,
+    "final_bankroll": 31195.0,
+    "per_book": {
+     "book_575": {
+      "n": 434,
+      "pnl": -1537.0
+     },
+     "book_16": {
+      "n": 369,
+      "pnl": 6578.0
+     },
+     "book_43": {
+      "n": 363,
+      "pnl": 4212.0
+     },
+     "book_899": {
+      "n": 246,
+      "pnl": 1537.0
+     },
+     "book_44": {
+      "n": 183,
+      "pnl": 11599.0
+     },
+     "book_417": {
+      "n": 87,
+      "pnl": -5320.0
+     },
+     "book_997": {
+      "n": 48,
+      "pnl": -2350.0
+     },
+     "book_1011": {
+      "n": 35,
+      "pnl": 6999.0
+     },
+     "book_550": {
+      "n": 24,
+      "pnl": 1127.0
+     },
+     "book_909": {
+      "n": 11,
+      "pnl": -1100.0
+     },
+     "book_573": {
+      "n": 11,
+      "pnl": -550.0
+     }
+    }
+   }
+  },
+  "ev_0.1": {
+   "oos1": {
+    "label": "OOS1 EV>=0.1",
+    "n_bets": 844,
+    "staked": 84400.0,
+    "pnl": 8970.0,
+    "roi": 0.1063,
+    "final_bankroll": 18970.0,
+    "per_book": {
+     "book_417": {
+      "n": 251,
+      "pnl": 6437.0
+     },
+     "book_16": {
+      "n": 165,
+      "pnl": -1328.0
+     },
+     "book_575": {
+      "n": 152,
+      "pnl": -2530.0
+     },
+     "book_43": {
+      "n": 126,
+      "pnl": 6939.0
+     },
+     "book_27": {
+      "n": 64,
+      "pnl": 2440.0
+     },
+     "book_899": {
+      "n": 40,
+      "pnl": -872.0
+     },
+     "book_550": {
+      "n": 32,
+      "pnl": -2800.0
+     },
+     "book_44": {
+      "n": 14,
+      "pnl": 684.0
+     }
+    }
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.1",
+    "n_bets": 1364,
+    "staked": 136400.0,
+    "pnl": 19285.0,
+    "roi": 0.1414,
+    "final_bankroll": 29285.0,
+    "per_book": {
+     "book_575": {
+      "n": 359,
+      "pnl": -2794.0
+     },
+     "book_16": {
+      "n": 264,
+      "pnl": 6260.0
+     },
+     "book_43": {
+      "n": 260,
+      "pnl": 4555.0
+     },
+     "book_899": {
+      "n": 214,
+      "pnl": 1877.0
+     },
+     "book_44": {
+      "n": 123,
+      "pnl": 9638.0
+     },
+     "book_997": {
+      "n": 48,
+      "pnl": -2350.0
+     },
+     "book_417": {
+      "n": 39,
+      "pnl": -3250.0
+     },
+     "book_1011": {
+      "n": 35,
+      "pnl": 6999.0
+     },
+     "book_909": {
+      "n": 11,
+      "pnl": -1100.0
+     },
+     "book_573": {
+      "n": 11,
+      "pnl": -550.0
+     }
+    }
+   }
+  },
+  "ev_0.12": {
+   "oos1": {
+    "label": "OOS1 EV>=0.12",
+    "n_bets": 714,
+    "staked": 71400.0,
+    "pnl": 8498.0,
+    "roi": 0.119,
+    "final_bankroll": 18498.0,
+    "per_book": {
+     "book_417": {
+      "n": 222,
+      "pnl": 6656.0
+     },
+     "book_575": {
+      "n": 135,
+      "pnl": -2792.0
+     },
+     "book_16": {
+      "n": 134,
+      "pnl": -603.0
+     },
+     "book_43": {
+      "n": 95,
+      "pnl": 3585.0
+     },
+     "book_27": {
+      "n": 56,
+      "pnl": 3240.0
+     },
+     "book_899": {
+      "n": 40,
+      "pnl": -872.0
+     },
+     "book_550": {
+      "n": 18,
+      "pnl": -1400.0
+     },
+     "book_44": {
+      "n": 14,
+      "pnl": 684.0
+     }
+    }
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.12",
+    "n_bets": 1142,
+    "staked": 114200.0,
+    "pnl": 21627.0,
+    "roi": 0.1894,
+    "final_bankroll": 31627.0,
+    "per_book": {
+     "book_575": {
+      "n": 304,
+      "pnl": -932.0
+     },
+     "book_16": {
+      "n": 216,
+      "pnl": 10560.0
+     },
+     "book_43": {
+      "n": 198,
+      "pnl": 3225.0
+     },
+     "book_899": {
+      "n": 191,
+      "pnl": -453.0
+     },
+     "book_44": {
+      "n": 111,
+      "pnl": 8378.0
+     },
+     "book_997": {
+      "n": 39,
+      "pnl": -1900.0
+     },
+     "book_1011": {
+      "n": 35,
+      "pnl": 6999.0
+     },
+     "book_417": {
+      "n": 26,
+      "pnl": -2600.0
+     },
+     "book_909": {
+      "n": 11,
+      "pnl": -1100.0
+     },
+     "book_573": {
+      "n": 11,
+      "pnl": -550.0
+     }
+    }
+   }
+  },
+  "exec_median": {
+   "oos2": {
+    "label": "OOS2 exec @median",
+    "n_bets": 1563,
+    "staked": 156300.0,
+    "pnl": 3468.0,
+    "roi": 0.0222,
+    "final_bankroll": 13468.0,
+    "per_book": {
+     "consensus": {
+      "n": 1563,
+      "pnl": 3468.0
+     }
+    }
+   }
+  },
+  "exec_consensus": {
+   "oos2": {
+    "label": "OOS2 exec @consensus",
+    "n_bets": 1563,
+    "staked": 156300.0,
+    "pnl": 3468.0,
+    "roi": 0.0222,
+    "final_bankroll": 13468.0,
+    "per_book": {
+     "consensus": {
+      "n": 1563,
+      "pnl": 3468.0
+     }
+    }
+   }
+  },
+  "min_books_2": {
+   "oos2": {
+    "label": "OOS2 n_books>=2",
+    "n_bets": 1563,
+    "staked": 156300.0,
+    "pnl": 19446.0,
+    "roi": 0.1244,
+    "final_bankroll": 29446.0,
+    "per_book": {
+     "book_575": {
+      "n": 410,
+      "pnl": -2352.0
+     },
+     "book_16": {
+      "n": 320,
+      "pnl": 6770.0
+     },
+     "book_43": {
+      "n": 307,
+      "pnl": 4199.0
+     },
+     "book_899": {
+      "n": 224,
+      "pnl": 3237.0
+     },
+     "book_44": {
+      "n": 134,
+      "pnl": 10243.0
+     },
+     "book_417": {
+      "n": 63,
+      "pnl": -5650.0
+     },
+     "book_997": {
+      "n": 48,
+      "pnl": -2350.0
+     },
+     "book_1011": {
+      "n": 35,
+      "pnl": 6999.0
+     },
+     "book_909": {
+      "n": 11,
+      "pnl": -1100.0
+     },
+     "book_573": {
+      "n": 11,
+      "pnl": -550.0
+     }
+    }
+   }
+  }
+ },
+ "bet_count_comparison_runs": {
+  "bet365_only_20261204_oos_retrain": {
+   "oos1": 133,
+   "oos2": 153
+  },
+  "consensus_ge2books_20261205": {
+   "oos1": 126,
+   "oos2": 141
+  },
+  "anybook_ge1_this_run": {
+   "oos1": 975,
+   "oos2": 1563
+  }
+ },
+ "model": "CatBoost G2 refit <=2024-06-30, params {'iterations': 500, 'depth': 4, 'l2_leaf_reg': 10.0}, seed 20261125",
+ "ratio_half_fit": 0.4279,
+ "verdict": "OOS2 primary（anybook ≥1 book，one-bet-unchanged）：1563 注 ROI +12.44%（CI95 [0.0657, 0.1824]，exec @ best price）— n>=30 達標",
+ "exec_price_gap_analysis": {
+  "best_exec_roi": 0.1244,
+  "median_exec_roi": 0.0222,
+  "gap": "約 +10pp 全部來自 best-vs-median 價差捕捉",
+  "caveat": "max-across-books 可揀中 stale/outlier 報價 — +12.44% 係上限估計；保守估計（median exec）+2.22%"
+ }
+}

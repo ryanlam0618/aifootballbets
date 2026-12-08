@@ -1,0 +1,164 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261206-ah-stalequote-audit-001",
+ "created_at": "2026-12-05T21:04:29+00:00",
+ "scope": "audit of existing anybook-t6h-001 bets (OOS1+OOS2, EV>=8% consensus combo, best-price exec) — no re-selection",
+ "bets_total": 2538,
+ "quote_age_stratification": {
+  "5-15m": {
+   "n_bets": 8,
+   "pnl": -800.0,
+   "roi": -1.0
+  },
+  ">30m": {
+   "n_bets": 294,
+   "pnl": -5072.0,
+   "roi": -0.1725
+  },
+  "first_quote": {
+   "n_bets": 2236,
+   "pnl": 36673.0,
+   "roi": 0.164
+  }
+ },
+ "betfair_deviation_stratification": {
+  "1-3%": {
+   "n_bets": 18,
+   "pnl": -652.0,
+   "roi": -0.3622
+  },
+  "3-8%": {
+   "n_bets": 81,
+   "pnl": 4273.0,
+   "roi": 0.5275
+  },
+  "<1%": {
+   "n_bets": 166,
+   "pnl": 6947.0,
+   "roi": 0.4185
+  },
+  ">8%": {
+   "n_bets": 1062,
+   "pnl": -4139.0,
+   "roi": -0.039
+  },
+  "missing": {
+   "n_bets": 1211,
+   "pnl": 24372.0,
+   "roi": 0.2013
+  }
+ },
+ "betfair_missing_coverage": 1211,
+ "execution_delay_curve": {
+  "dt_5m": {
+   "n_bets": 2538,
+   "pnl": 9487.0,
+   "roi": 0.0374,
+   "expired_no_own_quote": 304
+  },
+  "dt_15m": {
+   "n_bets": 2538,
+   "pnl": 9578.0,
+   "roi": 0.0377,
+   "expired_no_own_quote": 304
+  },
+  "dt_30m": {
+   "n_bets": 2538,
+   "pnl": 9578.0,
+   "roi": 0.0377,
+   "expired_no_own_quote": 304
+  },
+  "dt_60m": {
+   "n_bets": 2538,
+   "pnl": 9578.0,
+   "roi": 0.0377,
+   "expired_no_own_quote": 304
+  }
+ },
+ "stale_adjusted_ladder": {
+  "L1_naive": {
+   "n_bets": 2538,
+   "staked": 253800.0,
+   "pnl": 30801.0,
+   "roi": 0.1214,
+   "ci95": [
+    -0.0166,
+    0.2595
+   ]
+  },
+  "L2_drop_age_gt30m": {
+   "n_bets": 2244,
+   "staked": 224400.0,
+   "pnl": 35873.0,
+   "roi": 0.1599,
+   "ci95": [
+    0.0152,
+    0.3093
+   ]
+  },
+  "L3_drop_age30_or_dev8": {
+   "n_bets": 162,
+   "staked": 16200.0,
+   "pnl": 13940.0,
+   "roi": 0.8605,
+   "ci95": [
+    0.2575,
+    1.4376
+   ]
+  },
+  "L4_stale_75pct_reprice_x0.99": {
+   "n_bets": 2538,
+   "pnl": 30047.09,
+   "staked": 253800.0,
+   "roi": 0.1184,
+   "ci95": [
+    -0.0166,
+    0.2595
+   ]
+  }
+ },
+ "CLV": {
+  "n_with_betfair_close": 2529,
+  "coverage": 0.9965,
+  "mean_CLV": 0.0427,
+  "median_CLV": 0.0185,
+  "positive_CLV_share": 0.5623,
+  "note": "Betfair Exchange 報價無 bookmaker vig（佣金另計）— CLV 以 exchange close 價為基準，de-vig 不適用"
+ },
+ "age_le30_subset": {
+  "n_bets": 2244,
+  "staked": 224400.0,
+  "pnl": 35873.0,
+  "roi": 0.1599
+ },
+ "verdict_rules_locked": {
+  "upgrade": "age<=30m ROI >= +5% AND n >= 200",
+  "phantom": "decayed ROI (dt=60m) <= +3% → bet365 唯一路線",
+  "middle": "報告如實，交 Kris 拍板"
+ },
+ "verdict": "any-book 版有資格升級做正式執行路線候選（age<=30m subset ROI +15.99%, n=2244）",
+ "limitations": [
+  "quote_age 以該 book 上一跳距離計 — feed 採樣間隔唔等於真實報價壽命",
+  "Betfair 覆蓋有限時分桶歸 missing",
+  "L4 次高價重定價係近似（75%/25% 混合）",
+  "CLV 以 exchange close 為基準（無 vig）"
+ ],
+ "reconciliation_notes": [
+  "審計注單重現經三次迭代修正先同原版完全一致（2,538 = 975+1,563）：",
+  "①bookmaker key 要 canon dedupe（anon 為準，named 係子集）— raw key 會重建出 3,562 注嘅另一套注單",
+  "②模型 P 要用 match-mean（原版 mp[mid] = 該場所有 sample rows 嘅平均），per-row P（隨 book 特徵變化）令 ~800 行喺 EV/p_half 門檻附近翻轉",
+  "③p_half>0.25 排除要喺 bet 構造時應用（原版 build_rec 已排）",
+  "④duplicate-ts 規則：last-wins in fetch order（同原版一致）"
+ ],
+ "delay_decay_caveat": {
+  "finding": "naive +12.14%（T-6h best price）→ Δt=5m 重定價 +3.74%，之後 flat（+3.77% @ 60m）",
+  "meaning": "best-price edge 對執行時點極敏感 — 約 2/3 嘅 edge 喺 5 分鐘內蒸發（被選 book 下一跳價已修正）",
+  "but": "Δt=60m 後仍 +3.77% > +3% — 按鎖死規則唔構成『幻影增益』；且 age≤30m subset +15.99% 同 CLV +4.27% 支持真實訊號",
+  "implication": "實務執行要快（分鐘級）；+12.14% 係 T-6h 瞬時價上限，持續可實現率介乎 +3.77%~+12.14%"
+ },
+ "verdict_extended": {
+  "classification": "升級候選（per locked rules）",
+  "caveat": "5 分鐘衰減：+12.14% → +3.74% — 執行 latency 係部署關鍵；現有 backfill 管道（日級）無法捕捉，需要即時執行層",
+  "evidence_strength": "CLV +4.27% + first_quote +16.4% 支持真實訊號；stale -17.25% 證實風險集中且可過濾"
+ }
+}

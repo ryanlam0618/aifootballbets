@@ -1,0 +1,133 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261204-ah-awayside-backtest-001",
+ "created_at": "2026-12-03T21:41:51+00:00",
+ "mirror_rules_declared": {
+  "away+0.25_full_win": "home full loss (settlement=='full_loss')",
+  "away+0.25_half_win": "draw (settlement=='half_loss')",
+  "away+0.25_full_loss": "home win (settlement=='win')",
+  "probability_split": "CatBoost G2 binary P(home win); 3-way via B-table neutral ratio (0.4279, estimated on fit rows <=2024-06) — documented approximation",
+  "away_line_format": "CRITICAL FIX: away +0.25 (receiving) quotes are stored as selection='away' line='-0.25' — the line label is per-selection perspective (away/'−0.25' = away's price on the home-gives-0.25 line). The first run used selection='away' line='0.25' (away-GIVES side) which produced an absurd +35% fake ROI; verification (implied probs of home'−0.25'+away'−0.25' sum to ~1.01; home'0.25'+away'0.25' likewise) identified the correct series and the run was redone."
+ },
+ "coverage": {
+  "oos1_rows": 18755,
+  "oos1_with_away_quote": 18755,
+  "oos2_rows": 27508,
+  "oos2_with_away_quote": 27508
+ },
+ "away_oos1_sweep_top5": [
+  {
+   "ev_threshold": 0.04,
+   "book_filter": "BIA(sharp)",
+   "min_odds": 1.5,
+   "label": "away EV>=4% BIA(sharp) min_odds=1.5",
+   "n_bets": 437,
+   "staked": 43700.0,
+   "pnl": 3458.5,
+   "roi": 0.0791
+  },
+  {
+   "ev_threshold": 0.08,
+   "book_filter": "BIA(sharp)",
+   "min_odds": 1.5,
+   "label": "away EV>=8% BIA(sharp) min_odds=1.5",
+   "n_bets": 259,
+   "staked": 25900.0,
+   "pnl": 2007.5,
+   "roi": 0.0775
+  },
+  {
+   "ev_threshold": 0.04,
+   "book_filter": "BIA(sharp)",
+   "min_odds": null,
+   "label": "away EV>=4% BIA(sharp) min_odds=None",
+   "n_bets": 492,
+   "staked": 49200.0,
+   "pnl": 3652.0,
+   "roi": 0.0742
+  },
+  {
+   "ev_threshold": 0.08,
+   "book_filter": "BIA(sharp)",
+   "min_odds": null,
+   "label": "away EV>=8% BIA(sharp) min_odds=None",
+   "n_bets": 281,
+   "staked": 28100.0,
+   "pnl": 1966.5,
+   "roi": 0.07
+  },
+  {
+   "ev_threshold": 0.06,
+   "book_filter": "BIA(sharp)",
+   "min_odds": 1.5,
+   "label": "away EV>=6% BIA(sharp) min_odds=1.5",
+   "n_bets": 347,
+   "staked": 34700.0,
+   "pnl": 2389.0,
+   "roi": 0.0688
+  }
+ ],
+ "away_oos2_chosen_unchanged": {
+  "label": "away OOS2",
+  "n_bets": 466,
+  "staked": 46600.0,
+  "pnl": -4669.5,
+  "roi": -0.1002
+ },
+ "home_baseline_combo": {
+  "oos1": {
+   "label": "home OOS1",
+   "n_bets": 133,
+   "staked": 13300.0,
+   "pnl": 852.0,
+   "roi": 0.0641
+  },
+  "oos2": {
+   "label": "home OOS2",
+   "n_bets": 153,
+   "staked": 15300.0,
+   "pnl": 1302.0,
+   "roi": 0.0851
+  }
+ },
+ "both_sides_EV8": {
+  "both_bets": {
+   "oos1": {
+    "label": "both-sides OOS1",
+    "n_bets": 2499,
+    "staked": 249900.0,
+    "pnl": -6257.0,
+    "roi": -0.025
+   },
+   "oos2": {
+    "label": "both-sides OOS2",
+    "n_bets": 3984,
+    "staked": 398400.0,
+    "pnl": -31835.5,
+    "roi": -0.0799
+   }
+  },
+  "max_ev_side": {
+   "oos1": {
+    "label": "max-EV OOS1",
+    "n_bets": 2499,
+    "staked": 249900.0,
+    "pnl": -6257.0,
+    "roi": -0.025
+   },
+   "oos2": {
+    "label": "max-EV OOS2",
+    "n_bets": 3984,
+    "staked": 398400.0,
+    "pnl": -31835.5,
+    "roi": -0.0799
+   }
+  }
+ },
+ "verdict": "away-only（OOS1 揀 4%/BIA(sharp)，OOS2 一注不改）：466 注 ROI -10.02% → away side 冇正 ROI（edge 唔鏡像）",
+ "false_first_run": {
+  "what": "away ROI +35% (1,600-1,900 bets) using away/'0.25' quotes",
+  "cause": "line semantics: away/'0.25' = away-GIVES-0.25 price (mirror of home +0.25), not the away-receives price; model P(home lose) vs away-gives odds = spurious EV",
+  "discovered_by": "sanity checks: (a) all EV thresholds gave identical ~+35.3% ROI, (b) both-sides-of-same-match combined +32% (impossible), (c) mirror O_home+O_away sum ~6.8-10.5 instead of ~1.01 implied-prob check"
+ }
+}

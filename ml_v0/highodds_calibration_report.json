@@ -1,0 +1,232 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261206-ah-highodds-calibration-001",
+ "created_at": "2026-12-05T22:18:44+00:00",
+ "calibration_by_odds_bucket": {
+  "oos1": {
+   "1.5-1.7": {
+    "n": 6375,
+    "slope": 0.7393,
+    "intercept": 0.1539,
+    "brier": 0.2272,
+    "ece": 0.0376
+   },
+   "1.7-1.9": {
+    "n": 1847,
+    "slope": 0.3944,
+    "intercept": 0.2764,
+    "brier": 0.2512,
+    "ece": 0.0703
+   },
+   "1.9-2.1": {
+    "n": 1821,
+    "slope": 0.4107,
+    "intercept": 0.2893,
+    "brier": 0.2511,
+    "ece": 0.0635
+   },
+   "2.1-2.4": {
+    "n": 2423,
+    "slope": 0.4784,
+    "intercept": 0.1769,
+    "brier": 0.2341,
+    "ece": 0.0372
+   },
+   "2.4-3.0": {
+    "n": 2403,
+    "slope": 0.4965,
+    "intercept": 0.1209,
+    "brier": 0.2057,
+    "ece": 0.05
+   },
+   "3.0+": {
+    "n": 3886,
+    "slope": 0.4463,
+    "intercept": 0.1247,
+    "brier": 0.1779,
+    "ece": 0.0387
+   }
+  },
+  "oos2_sealed": {
+   "1.5-1.7": {
+    "n": 8800,
+    "slope": 0.6958,
+    "intercept": 0.1938,
+    "brier": 0.2253,
+    "ece": 0.0324
+   },
+   "1.7-1.9": {
+    "n": 3211,
+    "slope": 0.0195,
+    "intercept": 0.4854,
+    "brier": 0.2575,
+    "ece": 0.0589
+   },
+   "1.9-2.1": {
+    "n": 2945,
+    "slope": -0.182,
+    "intercept": 0.5518,
+    "brier": 0.2598,
+    "ece": 0.0739
+   },
+   "2.1-2.4": {
+    "n": 3398,
+    "slope": -0.0653,
+    "intercept": 0.43,
+    "brier": 0.2486,
+    "ece": 0.0479
+   },
+   "2.4-3.0": {
+    "n": 3891,
+    "slope": 0.1489,
+    "intercept": 0.2596,
+    "brier": 0.2195,
+    "ece": 0.0728
+   },
+   "3.0+": {
+    "n": 5263,
+    "slope": 0.4773,
+    "intercept": 0.1235,
+    "brier": 0.1821,
+    "ece": 0.0382
+   }
+  }
+ },
+ "pooled_highodds_slope_oos1": 0.484,
+ "ge24_stale_audit": {
+  "bets_selected": 3010,
+  "age_stratification": {
+   "5-15m": {
+    "n_bets": 4,
+    "pnl": -400.0,
+    "roi": -1.0
+   },
+   "<5m": {
+    "n_bets": 7,
+    "pnl": -700.0,
+    "roi": -1.0
+   },
+   ">30m": {
+    "n_bets": 343,
+    "pnl": -15290.0,
+    "roi": -0.4458
+   },
+   "first_quote": {
+    "n_bets": 2656,
+    "pnl": 12435.0,
+    "roi": 0.0468
+   }
+  },
+  "betfair_deviation": {
+   "1-3%": {
+    "n_bets": 16,
+    "pnl": -1350.0,
+    "roi": -0.8438
+   },
+   "3-8%": {
+    "n_bets": 56,
+    "pnl": 2061.0,
+    "roi": 0.368
+   },
+   "<1%": {
+    "n_bets": 318,
+    "pnl": 5553.0,
+    "roi": 0.1746
+   },
+   ">8%": {
+    "n_bets": 1138,
+    "pnl": -42068.0,
+    "roi": -0.3697
+   },
+   "missing": {
+    "n_bets": 1482,
+    "pnl": 31849.0,
+    "roi": 0.2149
+   }
+  },
+  "betfair_missing": 1482,
+  "delay_curve": {
+   "dt_5m": {
+    "n_bets": 3010,
+    "pnl": -27227.0,
+    "roi": -0.0905,
+    "expired_no_own_quote": 3010
+   },
+   "dt_15m": {
+    "n_bets": 3010,
+    "pnl": -28364.0,
+    "roi": -0.0942,
+    "expired_no_own_quote": 3010
+   },
+   "dt_30m": {
+    "n_bets": 3010,
+    "pnl": -28722.0,
+    "roi": -0.0954,
+    "expired_no_own_quote": 3010
+   },
+   "dt_60m": {
+    "n_bets": 3010,
+    "pnl": -30139.0,
+    "roi": -0.1001,
+    "expired_no_own_quote": 3010
+   }
+  }
+ },
+ "bet365_diagnosis": {
+  "oos1_ge24_ev8": {
+   "n": 120,
+   "roi": -0.4917
+  },
+  "oos2_ge24_ev8": {
+   "n": 152,
+   "roi": 2.4408
+  },
+  "oos1_ge24_ev5": {
+   "n": 143,
+   "roi": 2.2168
+  },
+  "oos2_ge24_ev5": {
+   "n": 185,
+   "roi": -2.8054
+  }
+ },
+ "cross_book_outlier": {
+  "n": 2996,
+  "mean_gap_vs_second": 0.0941,
+  "n_gap_gt_10pct": 541,
+  "gap_gt_10pct_roi": 0.1405,
+  "corr_gap_vs_won": -0.0169
+ },
+ "multiple_comparison_accounting": {
+  "M_grid": 88,
+  "history_trials": "A0/A1/A2/A3/sigtest/consensus/anybook/oddsrange ≈ 15+ task 級評估；連內部 sensitivity 遠高於此",
+  "M_effective_estimate": "≈103+",
+  "note": "正式 DSR 需完整 returns 序列；此處以折扣心態報告"
+ },
+ "verdict_rules_locked": {
+  "true_signal": "5min-lag ROI >= +8% AND pooled high-odds slope >= 0.95",
+  "artifact": "lag ROI <= +3% OR pooled slope < 0.90",
+  "middle": "report as-is, Kris decides"
+ },
+ "verdict": "≥2.4 subset 5min-lag ROI -9.05% / pooled slope 0.484 → artifact（lag ≤ +3% 或 slope < 0.90 過自信）— 回歸 EV≥8% control，高賠率規則作廢",
+ "limitations": [
+  "quote_age 以該 book 上一跳距離計 — 採樣間隔唔等於真實報價壽命",
+  "L3 子集樣本極細（162 注）— 僅供參考",
+  "CLV 以 exchange close 為基準（無 vig）",
+  "多重比較：全 project 檢定次數多 — 證據打折"
+ ],
+ "verdict_extended": {
+  "classification": "ARTIFACT — 高賠率規則作廢",
+  "evidence_summary": {
+   "lag5_roi": -0.0905,
+   "lag60_roi": -0.1001,
+   "pooled_slope_oos1": 0.484,
+   "slope_oos2_sealed_24_30": 0.1489
+  },
+  "retractions": [
+   "oddsrange-power-001 嘅 anybook ≥2.4 +23.65% OOS2 結論撤回（naive best-price 執行 artifact）",
+   "stalequote-audit-001 嘅「升級候選」判決修訂（naive 執行；≥2.4 lag-settled −9%）"
+  ],
+  "final_route": "bet365 EV≥8%（兩季 OOS +6.41%/+8.51%）維持唯一執行路線"
+ }
+}

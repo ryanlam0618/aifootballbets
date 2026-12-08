@@ -1,0 +1,223 @@
+{
+ "schema_version": "1.0",
+ "task_id": "20261205-ah-consensus-retest-001",
+ "created_at": "2026-12-05T11:17:49+00:00",
+ "spec": "pre-registered locked combo EV>=0.08/min odds 1.5/excl p_half>0.25/flat 100/slip 0/comm 0；共識價 = median across books（anon-deduped，n>=2）",
+ "settlement_cross_check": {
+  "mismatches": 0,
+  "rows_checked": 46263
+ },
+ "coverage": {
+  "oos1_matches": 18755,
+  "oos2_matches": 27508,
+  "matches_with_consensus_ge2books": 5517
+ },
+ "oos1_confirmation": {
+  "label": "OOS1 confirmation (EV>=8%, locked combo)",
+  "n_bets": 126,
+  "staked": 12600.0,
+  "pnl": 748.5,
+  "roi": 0.0594,
+  "roi_ci95_match_bootstrap": [
+   -0.1064,
+   0.2281
+  ],
+  "mean_n_books": 7.74,
+  "mean_odds": 2.106
+ },
+ "oos2_primary_verdict": {
+  "label": "OOS2 primary verdict (EV>=8%, one-bet-unchanged)",
+  "n_bets": 141,
+  "staked": 14100.0,
+  "pnl": 554.0,
+  "roi": 0.0393,
+  "roi_ci95_match_bootstrap": [
+   -0.1261,
+   0.2097
+  ],
+  "mean_n_books": 11.09,
+  "mean_odds": 2.151
+ },
+ "n_ok": true,
+ "sensitivity_posthoc": {
+  "marked": "POST-HOC sensitivity — 唔係 pre-registered verdict 一部分",
+  "ev_0.06": {
+   "oos1": {
+    "label": "OOS1 EV>=0.06",
+    "n_bets": 153,
+    "staked": 15300.0,
+    "pnl": 490.0,
+    "roi": 0.032,
+    "roi_ci95_match_bootstrap": [
+     -0.1193,
+     0.1873
+    ],
+    "mean_n_books": 7.74,
+    "mean_odds": 2.064
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.06",
+    "n_bets": 162,
+    "staked": 16200.0,
+    "pnl": 523.5,
+    "roi": 0.0323,
+    "roi_ci95_match_bootstrap": [
+     -0.1214,
+     0.1891
+    ],
+    "mean_n_books": 11.18,
+    "mean_odds": 2.107
+   }
+  },
+  "ev_0.1": {
+   "oos1": {
+    "label": "OOS1 EV>=0.1",
+    "n_bets": 109,
+    "staked": 10900.0,
+    "pnl": 502.0,
+    "roi": 0.0461,
+    "roi_ci95_match_bootstrap": [
+     -0.139,
+     0.2308
+    ],
+    "mean_n_books": 7.74,
+    "mean_odds": 2.15
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.1",
+    "n_bets": 123,
+    "staked": 12300.0,
+    "pnl": 621.5,
+    "roi": 0.0505,
+    "roi_ci95_match_bootstrap": [
+     -0.1306,
+     0.24
+    ],
+    "mean_n_books": 11.09,
+    "mean_odds": 2.207
+   }
+  },
+  "ev_0.12": {
+   "oos1": {
+    "label": "OOS1 EV>=0.12",
+    "n_bets": 92,
+    "staked": 9200.0,
+    "pnl": 519.5,
+    "roi": 0.0565,
+    "roi_ci95_match_bootstrap": [
+     -0.1416,
+     0.2652
+    ],
+    "mean_n_books": 7.76,
+    "mean_odds": 2.203
+   },
+   "oos2": {
+    "label": "OOS2 EV>=0.12",
+    "n_bets": 103,
+    "staked": 10300.0,
+    "pnl": 891.0,
+    "roi": 0.0865,
+    "roi_ci95_match_bootstrap": [
+     -0.1223,
+     0.3001
+    ],
+    "mean_n_books": 11.09,
+    "mean_odds": 2.27
+   }
+  },
+  "consensus_mean": {
+   "oos1": {
+    "label": "OOS1 mean",
+    "n_bets": 92,
+    "staked": 9200.0,
+    "pnl": 671.82,
+    "roi": 0.073,
+    "roi_ci95_match_bootstrap": [
+     -0.1209,
+     0.2731
+    ],
+    "mean_n_books": 7.79,
+    "mean_odds": 2.137
+   },
+   "oos2": {
+    "label": "OOS2 mean",
+    "n_bets": 126,
+    "staked": 12600.0,
+    "pnl": 930.79,
+    "roi": 0.0739,
+    "roi_ci95_match_bootstrap": [
+     -0.0987,
+     0.2538
+    ],
+    "mean_n_books": 11.1,
+    "mean_odds": 2.12
+   }
+  },
+  "min_books_3": {
+   "oos2": {
+    "label": "OOS2 n_books>=3",
+    "n_bets": 141,
+    "staked": 14100.0,
+    "pnl": 554.0,
+    "roi": 0.0393,
+    "roi_ci95_match_bootstrap": [
+     -0.1261,
+     0.2097
+    ],
+    "mean_n_books": 11.09,
+    "mean_odds": 2.151
+   }
+  },
+  "min_books_5": {
+   "oos2": {
+    "label": "OOS2 n_books>=5",
+    "n_bets": 140,
+    "staked": 14000.0,
+    "pnl": 654.0,
+    "roi": 0.0467,
+    "roi_ci95_match_bootstrap": [
+     -0.1207,
+     0.2199
+    ],
+    "mean_n_books": 11.14,
+    "mean_odds": 2.124
+   }
+  },
+  "min_books_8": {
+   "oos2": {
+    "label": "OOS2 n_books>=8",
+    "n_bets": 138,
+    "staked": 13800.0,
+    "pnl": 657.0,
+    "roi": 0.0476,
+    "roi_ci95_match_bootstrap": [
+     -0.1202,
+     0.2239
+    ],
+    "mean_n_books": 11.2,
+    "mean_odds": 2.128
+   }
+  }
+ },
+ "execution_crosscheck_bet365": {
+  "n_consensus_bets": 141,
+  "n_with_bet365_quote": 130,
+  "fill_rate": 0.922,
+  "price_diff_consensus_minus_bet365": {
+   "mean": -0.0655,
+   "median": -0.0225,
+   "p10": -0.25,
+   "p90": 0.111
+  },
+  "limitation": "共識價唔係真 book — 無法直接落注；cross-check 只反映 bet365 可見價與共識價嘅關係"
+ },
+ "model": "CatBoost G2 refit <=2024-06-30, params {'iterations': 500, 'depth': 4, 'l2_leaf_reg': 10.0}, seed 20261125 (identical to oos_retrain)",
+ "ratio_half_fit": 0.4279,
+ "verdict": "OOS2 primary verdict（one-bet-unchanged）：141 注 ROI +3.93%（CI95 [-0.1261, 0.2097]）— n>=30 達標；共識價下策略維持正 ROI；OOS1 確認 126 注 +5.94%",
+ "combined_two_seasons": {
+  "n_bets": 267,
+  "staked": 26700.0,
+  "pnl": 1302.5,
+  "roi": 0.0488
+ }
+}
