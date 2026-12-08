@@ -1,0 +1,130 @@
+{
+  "protocol1": {
+    "cal_params": {
+      "platt": {
+        "a": 1.1079385549799514,
+        "b": 0.023065306799514438
+      },
+      "temperature": {
+        "T": 0.9099832913698997
+      },
+      "isotonic": {
+        "note": "sensitivity only — overfit risk"
+      }
+    },
+    "ratio_half": 0.4279,
+    "arms": {
+      "platt": {
+        "n_oos1": 149,
+        "roi_oos1": 0.0474,
+        "n_oos2": 170,
+        "roi_oos2": 0.0345,
+        "pnl_oos2": 586.0,
+        "ll_oos2": 0.6482291474166635,
+        "slope_oos2_after": 0.7173947096939478,
+        "slope_oos1_after": 0.781558188809961
+      },
+      "temperature": {
+        "n_oos1": 135,
+        "roi_oos1": 0.0712,
+        "n_oos2": 156,
+        "roi_oos2": 0.0606,
+        "pnl_oos2": 946.0,
+        "ll_oos2": 0.6479917685535909,
+        "slope_oos2_after": 0.7233619283005766,
+        "slope_oos1_after": 0.7876516213368525
+      },
+      "isotonic": {
+        "n_oos1": 147,
+        "roi_oos1": -0.0025,
+        "n_oos2": 183,
+        "roi_oos2": 0.079,
+        "pnl_oos2": 1445.0,
+        "ll_oos2": 0.6517707539324712,
+        "slope_oos2_after": 0.6697852400282539,
+        "slope_oos1_after": 0.7360844948520444
+      },
+      "raw_baseline": {
+        "n_oos1": 133,
+        "roi_oos1": 0.0641,
+        "n_oos2": 153,
+        "roi_oos2": 0.0851,
+        "ll_oos2": 0.6448725324998356,
+        "slope_oos2_after": 0.7942617301191136
+      }
+    }
+  },
+  "protocol2": {
+    "cal_params": {
+      "platt": {
+        "a": 1.110887290144437,
+        "b": 0.02504117119091328
+      },
+      "temperature": {
+        "T": 0.9093106086912804
+      },
+      "isotonic": {
+        "note": "sensitivity only — overfit risk"
+      }
+    },
+    "ratio_half": 0.4306,
+    "n_test_rows_bet365": 2483,
+    "honesty": "校準層只用 ≤2023-06-30 數據（OOF 內部擬合）；23/24 仍然係處女測試",
+    "arms": {
+      "platt": {
+        "n_bets": 392,
+        "staked": 39200.0,
+        "pnl": -5893.0,
+        "roi": -0.1503,
+        "roi_bootstrap": {
+          "n": 392,
+          "roi": -0.15033163265306124,
+          "ci_low": -0.23543558673469386,
+          "ci_high": -0.06451530612244898
+        },
+        "ll_2324": 0.657465055702531,
+        "slope_2324_after": 0.6422124327082002
+      },
+      "temperature": {
+        "n_bets": 375,
+        "staked": 37500.0,
+        "pnl": -5362.0,
+        "roi": -0.143,
+        "roi_bootstrap": {
+          "n": 375,
+          "roi": -0.14298666666666668,
+          "ci_low": -0.2286953333333333,
+          "ci_high": -0.05482400000000004
+        },
+        "ll_2324": 0.6564337401284762,
+        "slope_2324_after": 0.6487194268671118
+      },
+      "isotonic": {
+        "n_bets": 371,
+        "staked": 37100.0,
+        "pnl": -4971.0,
+        "roi": -0.134,
+        "roi_bootstrap": {
+          "n": 371,
+          "roi": -0.13398921832884098,
+          "ci_low": -0.22124191374663071,
+          "ci_high": -0.043714959568733225
+        },
+        "ll_2324": 0.6734728081316883,
+        "slope_2324_after": 0.5152992709271209
+      },
+      "raw_baseline": {
+        "n_bets": 375,
+        "roi": -0.1463,
+        "slope_2324_after": 0.7132963806022417
+      }
+    }
+  },
+  "verdict": {
+    "rule": "23/24 calibrated ROI >= +5% AND bootstrap CI excludes 0 -> line revives; else FINAL CLOSE",
+    "best_calibration": "isotonic",
+    "revive": false,
+    "final_close_if_not": "AH movement 線以「CLV 訊號真但校準不可修復」收口",
+    "honesty": "23/24 係處女測試（校準只用 ≤2023-06-30 OOF 數據）；結果唔可當新 edge 證據以外嘅嘢"
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "harness": {
+    "oos2_n": 153,
+    "oos2_roi": 0.0851,
+    "gate_passed": true
+  },
+  "overall": {
+    "oos1": {
+      "n": 133,
+      "roi": 0.0641,
+      "pnl": 852.0
+    },
+    "oos2": {
+      "n": 153,
+      "roi": 0.0851,
+      "pnl": 1302.0
+    },
+    "combined": {
+      "n": 286,
+      "roi": 0.0753,
+      "pnl": 2154.0
+    }
+  },
+  "by_league": {
+    "oos1_2425": [
+      {
+        "league": "Premier League",
+        "n": 30,
+        "win_rate": 0.5333,
+        "half_rate": 0.3,
+        "loss_rate": 0.1667,
+        "roi": 0.222,
+        "total_pnl_flat100": 666.0,
+        "reliable": true
+      },
+      {
+        "league": "Bundesliga",
+        "n": 18,
+        "win_rate": 0.5,
+        "half_rate": 0.1667,
+        "loss_rate": 0.3333,
+        "roi": 0.0056,
+        "total_pnl_flat100": 10.0,
+        "reliable": true
+      },
+      {
+        "league": "Serie A",
+        "n": 17,
+        "win_rate": 0.2353,
+        "half_rate": 0.4118,
+        "loss_rate": 0.3529,
+        "roi": -0.3112,
+        "total_pnl_flat100": -529.0,
+        "reliable": true
+      },
+      {
+        "league": "UCL",
+        "n": 17,
+        "win_rate": 0.5294,
+        "half_rate": 0.1765,
+        "loss_rate": 0.2941,
+        "roi": 0.2941,
+        "total_pnl_flat100": 500.0,
+        "reliable": true
+      },
+      {
+        "league": "La Liga",
+        "n": 16,
+        "win_rate": 0.5,
+        "half_rate": 0.125,
+        "loss_rate": 0.375,
+        "roi": -0.0069,
+        "total_pnl_flat100": -11.0,
+        "reliable": true
+      },
+      {
+        "league": "UEL",
+        "n": 14,
+        "win_rate": 0.5,
+        "half_rate": 0.2857,
+        "loss_rate": 0.2143,
+        "roi": 0.175,
+        "total_pnl_flat100": 245.0,
+        "reliable": false
+      },
+      {
+        "league": "Ligue 1",
+        "n": 9,
+        "win_rate": 0.4444,
+        "half_rate": 0.2222,
+        "loss_rate": 0.3333,
+        "roi": 0.1722,
+        "total_pnl_flat100": 155.0,
+        "reliable": false
+      },
+      {
+        "league": "UECL",
+        "n": 9,
+        "win_rate": 0.3333,
+        "half_rate": 0.2222,
+        "loss_rate": 0.4444,
+        "roi": -0.1689,
+        "total_pnl_flat100": -152.0,
+        "reliable": false
+      },
+      {
+        "league": "A-League Men",
+        "n": 3,
+        "win_rate": 0.3333,
+        "half_rate": 0.6667,
+        "loss_rate": 0.0,
+        "roi": -0.1067,
+        "total_pnl_flat100": -32.0,
+        "reliable": false
+      }
+    ],
+    "oos2_2526": [
+      {
+        "league": "Premier League",
+        "n": 34,
+        "win_rate": 0.4412,
+        "half_rate": 0.2941,
+        "loss_rate": 0.2647,
+        "roi": 0.135,
+        "total_pnl_flat100": 459.0,
+        "reliable": true
+      },
+      {
+        "league": "UECL",
+        "n": 18,
+        "win_rate": 0.4444,
+        "half_rate": 0.1667,
+        "loss_rate": 0.3889,
+        "roi": -0.0128,
+        "total_pnl_flat100": -23.0,
+        "reliable": true
+      },
+      {
+        "league": "La Liga",
+        "n": 17,
+        "win_rate": 0.4118,
+        "half_rate": 0.2353,
+        "loss_rate": 0.3529,
+        "roi": -0.1482,
+        "total_pnl_flat100": -252.0,
+        "reliable": true
+      },
+      {
+        "league": "Bundesliga",
+        "n": 17,
+        "win_rate": 0.2941,
+        "half_rate": 0.4706,
+        "loss_rate": 0.2353,
+        "roi": -0.2276,
+        "total_pnl_flat100": -387.0,
+        "reliable": true
+      },
+      {
+        "league": "A-League Men",
+        "n": 15,
+        "win_rate": 0.4,
+        "half_rate": 0.2,
+        "loss_rate": 0.4,
+        "roi": -0.1107,
+        "total_pnl_flat100": -166.0,
+        "reliable": true
+      },
+      {
+        "league": "Serie A",
+        "n": 14,
+        "win_rate": 0.4286,
+        "half_rate": 0.2857,
+        "loss_rate": 0.2857,
+        "roi": 0.0879,
+        "total_pnl_flat100": 123.0,
+        "reliable": false
+      },
+      {
+        "league": "Ligue 1",
+        "n": 13,
+        "win_rate": 0.4615,
+        "half_rate": 0.1538,
+        "loss_rate": 0.3846,
+        "roi": -0.1054,
+        "total_pnl_flat100": -137.0,
+        "reliable": false
+      },
+      {
+        "league": "UCL",
+        "n": 10,
+        "win_rate": 0.6,
+        "half_rate": 0.2,
+        "loss_rate": 0.2,
+        "roi": 0.655,
+        "total_pnl_flat100": 655.0,
+        "reliable": false
+      },
+      {
+        "league": "UEL",
+        "n": 6,
+        "win_rate": 0.8333,
+        "half_rate": 0.0,
+        "loss_rate": 0.1667,
+        "roi": 0.6017,
+        "total_pnl_flat100": 361.0,
+        "reliable": false
+      },
+      {
+        "league": "FA Cup",
+        "n": 6,
+        "win_rate": 0.8333,
+        "half_rate": 0.0,
+        "loss_rate": 0.1667,
+        "roi": 1.0267,
+        "total_pnl_flat100": 616.0,
+        "reliable": false
+      },
+      {
+        "league": "Copa del Rey",
+        "n": 2,
+        "win_rate": 1.0,
+        "half_rate": 0.0,
+        "loss_rate": 0.0,
+        "roi": 0.765,
+        "total_pnl_flat100": 153.0,
+        "reliable": false
+      },
+      {
+        "league": "DFB Pokal",
+        "n": 1,
+        "win_rate": 0.0,
+        "half_rate": 0.0,
+        "loss_rate": 1.0,
+        "roi": -1.0,
+        "total_pnl_flat100": -100.0,
+        "reliable": false
+      }
+    ],
+    "combined": [
+      {
+        "league": "Premier League",
+        "n": 64,
+        "win_rate": 0.4844,
+        "half_rate": 0.2969,
+        "loss_rate": 0.2188,
+        "roi": 0.1758,
+        "total_pnl_flat100": 1125.0,
+        "reliable": true
+      },
+      {
+        "league": "Bundesliga",
+        "n": 35,
+        "win_rate": 0.4,
+        "half_rate": 0.3143,
+        "loss_rate": 0.2857,
+        "roi": -0.1077,
+        "total_pnl_flat100": -377.0,
+        "reliable": true
+      },
+      {
+        "league": "La Liga",
+        "n": 33,
+        "win_rate": 0.4545,
+        "half_rate": 0.1818,
+        "loss_rate": 0.3636,
+        "roi": -0.0797,
+        "total_pnl_flat100": -263.0,
+        "reliable": true
+      },
+      {
+        "league": "Serie A",
+        "n": 31,
+        "win_rate": 0.3226,
+        "half_rate": 0.3548,
+        "loss_rate": 0.3226,
+        "roi": -0.131,
+        "total_pnl_flat100": -406.0,
+        "reliable": true
+      },
+      {
+        "league": "UCL",
+        "n": 27,
+        "win_rate": 0.5556,
+        "half_rate": 0.1852,
+        "loss_rate": 0.2593,
+        "roi": 0.4278,
+        "total_pnl_flat100": 1155.0,
+        "reliable": true
+      },
+      {
+        "league": "UECL",
+        "n": 27,
+        "win_rate": 0.4074,
+        "half_rate": 0.1852,
+        "loss_rate": 0.4074,
+        "roi": -0.0648,
+        "total_pnl_flat100": -175.0,
+        "reliable": true
+      },
+      {
+        "league": "Ligue 1",
+        "n": 22,
+        "win_rate": 0.4545,
+        "half_rate": 0.1818,
+        "loss_rate": 0.3636,
+        "roi": 0.0082,
+        "total_pnl_flat100": 18.0,
+        "reliable": true
+      },
+      {
+        "league": "UEL",
+        "n": 20,
+        "win_rate": 0.6,
+        "half_rate": 0.2,
+        "loss_rate": 0.2,
+        "roi": 0.303,
+        "total_pnl_flat100": 606.0,
+        "reliable": true
+      },
+      {
+        "league": "A-League Men",
+        "n": 18,
+        "win_rate": 0.3889,
+        "half_rate": 0.2778,
+        "loss_rate": 0.3333,
+        "roi": -0.11,
+        "total_pnl_flat100": -198.0,
+        "reliable": true
+      },
+      {
+        "league": "FA Cup",
+        "n": 6,
+        "win_rate": 0.8333,
+        "half_rate": 0.0,
+        "loss_rate": 0.1667,
+        "roi": 1.0267,
+        "total_pnl_flat100": 616.0,
+        "reliable": false
+      },
+      {
+        "league": "Copa del Rey",
+        "n": 2,
+        "win_rate": 1.0,
+        "half_rate": 0.0,
+        "loss_rate": 0.0,
+        "roi": 0.765,
+        "total_pnl_flat100": 153.0,
+        "reliable": false
+      },
+      {
+        "league": "DFB Pokal",
+        "n": 1,
+        "win_rate": 0.0,
+        "half_rate": 0.0,
+        "loss_rate": 1.0,
+        "roi": -1.0,
+        "total_pnl_flat100": -100.0,
+        "reliable": false
+      }
+    ]
+  },
+  "baseline_all_bet365_no_ev_filter": {
+    "oos1_2425": {
+      "Serie A": {
+        "n": 377,
+        "win_rate": 0.4005,
+        "half_rate": 0.2838,
+        "loss_rate": 0.3156,
+        "reliable": true
+      },
+      "Premier League": {
+        "n": 374,
+        "win_rate": 0.4037,
+        "half_rate": 0.246,
+        "loss_rate": 0.3503,
+        "reliable": true
+      },
+      "UEL": {
+        "n": 147,
+        "win_rate": 0.5034,
+        "half_rate": 0.2109,
+        "loss_rate": 0.2857,
+        "reliable": true
+      },
+      "UECL": {
+        "n": 175,
+        "win_rate": 0.52,
+        "half_rate": 0.2057,
+        "loss_rate": 0.2743,
+        "reliable": true
+      },
+      "Coppa Italia": {
+        "n": 39,
+        "win_rate": 0.6923,
+        "half_rate": 0.0256,
+        "loss_rate": 0.2821,
+        "reliable": true
+      },
+      "UCL": {
+        "n": 154,
+        "win_rate": 0.4805,
+        "half_rate": 0.1753,
+        "loss_rate": 0.3442,
+        "reliable": true
+      },
+      "EFL Cup": {
+        "n": 83,
+        "win_rate": 0.6145,
+        "half_rate": 0.0,
+        "loss_rate": 0.3855,
+        "reliable": true
+      },
+      "La Liga": {
+        "n": 345,
+        "win_rate": 0.4551,
+        "half_rate": 0.2435,
+        "loss_rate": 0.3014,
+        "reliable": true
+      },
+      "Ligue 1": {
+        "n": 185,
+        "win_rate": 0.4216,
+        "half_rate": 0.2432,
+        "loss_rate": 0.3351,
+        "reliable": true
+      },
+      "Bundesliga": {
+        "n": 236,
+        "win_rate": 0.3686,
+        "half_rate": 0.2712,
+        "loss_rate": 0.3602,
+        "reliable": true
+      },
+      "FA Cup": {
+        "n": 110,
+        "win_rate": 0.4909,
+        "half_rate": 0.0091,
+        "loss_rate": 0.5,
+        "reliable": true
+      },
+      "A-League Men": {
+        "n": 176,
+        "win_rate": 0.3466,
+        "half_rate": 0.2557,
+        "loss_rate": 0.3977,
+        "reliable": true
+      },
+      "Copa del Rey": {
+        "n": 75,
+        "win_rate": 0.3467,
+        "half_rate": 0.04,
+        "loss_rate": 0.6133,
+        "reliable": true
+      },
+      "AFC Champions League": {
+        "n": 2,
+        "win_rate": 0.5,
+        "half_rate": 0.0,
+        "loss_rate": 0.5,
+        "reliable": false
+      },
+      "Coupe de France": {
+        "n": 1,
+        "win_rate": 0.0,
+        "half_rate": 1.0,
+        "loss_rate": 0.0,
+        "reliable": false
+      },
+      "Australia Cup": {
+        "n": 3,
+        "win_rate": 0.6667,
+        "half_rate": 0.0,
+        "loss_rate": 0.3333,
+        "reliable": false
+      },
+      "DFB Pokal": {
+        "n": 1,
+        "win_rate": 1.0,
+        "half_rate": 0.0,
+        "loss_rate": 0.0,
+        "reliable": false
+      },
+      "K League 1": {
+        "n": 10,
+        "win_rate": 0.7,
+        "half_rate": 0.1,
+        "loss_rate": 0.2,
+        "reliable": false
+      },
+      "Chinese Super League": {
+        "n": 7,
+        "win_rate": 0.5714,
+        "half_rate": 0.0,
+        "loss_rate": 0.4286,
+        "reliable": false
+      }
+    },
+    "oos2_2526": {
+      "EFL Cup": {
+        "n": 81,
+        "win_rate": 0.5556,
+        "half_rate": 0.0,
+        "loss_rate": 0.4444,
+        "reliable": true
+      },
+      "UEL": {
+        "n": 178,
+        "win_rate": 0.5,
+        "half_rate": 0.1461,
+        "loss_rate": 0.3539,
+        "reliable": true
+      },
+      "UCL": {
+        "n": 131,
+        "win_rate": 0.5267,
+        "half_rate": 0.1527,
+        "loss_rate": 0.3206,
+        "reliable": true
+      },
+      "UECL": {
+        "n": 203,
+        "win_rate": 0.468,
+        "half_rate": 0.1724,
+        "loss_rate": 0.3596,
+        "reliable": true
+      },
+      "Coppa Italia": {
+        "n": 40,
+        "win_rate": 0.7,
+        "half_rate": 0.05,
+        "loss_rate": 0.25,
+        "reliable": true
+      },
+      "La Liga": {
+        "n": 349,
+        "win_rate": 0.4842,
+        "half_rate": 0.2521,
+        "loss_rate": 0.2636,
+        "reliable": true
+      },
+      "Premier League": {
+        "n": 375,
+        "win_rate": 0.4293,
+        "half_rate": 0.2693,
+        "loss_rate": 0.3013,
+        "reliable": true
+      },
+      "Ligue 1": {
+        "n": 183,
+        "win_rate": 0.4426,
+        "half_rate": 0.2623,
+        "loss_rate": 0.2951,
+        "reliable": true
+      },
+      "Serie A": {
+        "n": 379,
+        "win_rate": 0.3905,
+        "half_rate": 0.2612,
+        "loss_rate": 0.3483,
+        "reliable": true
+      },
+      "Bundesliga": {
+        "n": 267,
+        "win_rate": 0.4345,
+        "half_rate": 0.2397,
+        "loss_rate": 0.3258,
+        "reliable": true
+      },
+      "A-League Men": {
+        "n": 163,
+        "win_rate": 0.3804,
+        "half_rate": 0.2638,
+        "loss_rate": 0.3558,
+        "reliable": true
+      },
+      "Copa del Rey": {
+        "n": 74,
+        "win_rate": 0.4054,
+        "half_rate": 0.0135,
+        "loss_rate": 0.5811,
+        "reliable": true
+      },
+      "FA Cup": {
+        "n": 99,
+        "win_rate": 0.5455,
+        "half_rate": 0.0,
+        "loss_rate": 0.4545,
+        "reliable": true
+      },
+      "DFB Pokal": {
+        "n": 2,
+        "win_rate": 0.5,
+        "half_rate": 0.0,
+        "loss_rate": 0.5,
+        "reliable": false
+      },
+      "Chinese Super League": {
+        "n": 1,
+        "win_rate": 0.0,
+        "half_rate": 0.0,
+        "loss_rate": 1.0,
+        "reliable": false
+      }
+    }
+  },
+  "note": "leagues with n<15 flagged unreliable; baseline = all bet365 -0.25 priced bets, no EV filter"
+}

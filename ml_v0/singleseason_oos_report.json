@@ -1,0 +1,76 @@
+{
+  "train_sizes": {
+    "control_fit_le_20240630": 53302,
+    "variantA_fit_le_20250630": 72057
+  },
+  "ratio_half": {
+    "control": 0.427883,
+    "variantA": 0.418915
+  },
+  "ll": {
+    "control": {
+      "ll_oos1": 0.6297833161409945,
+      "ll_oos2": 0.6448725324998356
+    },
+    "variantA": {
+      "ll_oos1": 0.592011588079395,
+      "ll_oos2": 0.6416414995390943
+    },
+    "oos2_paired_boot_variantA_minus_control": {
+      "mean_diff": -0.0032310329607412314,
+      "ci_low": -0.004718229820162953,
+      "ci_high": -0.0017535230038445075
+    }
+  },
+  "harness_verification": {
+    "control_oos1": {
+      "sim": {
+        "n_bets": 133,
+        "roi": 0.0641
+      },
+      "published": {
+        "roi": 0.0641,
+        "n": 133
+      },
+      "match": true
+    },
+    "control_oos2": {
+      "sim": {
+        "n_bets": 153,
+        "roi": 0.0851
+      },
+      "published": {
+        "roi": 0.0851,
+        "n": 153
+      },
+      "match": true
+    }
+  },
+  "oos2_combo": {
+    "control": {
+      "n_bets": 153,
+      "staked": 15300.0,
+      "pnl": 1302.0,
+      "roi": 0.0851,
+      "final_bankroll": 11302.0
+    },
+    "variantA": {
+      "n_bets": 114,
+      "staked": 11400.0,
+      "pnl": 1700.0,
+      "roi": 0.1491,
+      "final_bankroll": 11700.0
+    }
+  },
+  "roi_two_sample_boot_variantA_minus_control": {
+    "mean_diff": 0.06402476780185758,
+    "ci_low": -0.17087156002751977,
+    "ci_high": 0.2980814843481251
+  },
+  "verdict": {
+    "rule": "variantA 25/26 ROI significantly better than control (two-sample bootstrap CI low > 0) -> supports training-refresh; else keep current practice",
+    "variantA_roi_significantly_better": false,
+    "pipeline_2627_cutoff": "le_2026-06-30 (unchanged either way; this result affects expectation management only)",
+    "honesty_note": "25/26 \u5df2\u88ab\u89c0\u5bdf\u591a\u6b21\uff0c\u975e\u8655\u5973 OOS \u2014 \u672c\u7d50\u679c\u5514\u53ef\u4ee5\u7576\u65b0 edge \u8b49\u64da\uff0c\u53ea\u4fc2\u300c\u8a13\u7df4\u96c6\u52a0 24/25 \u6703\u5514\u6703\u6539\u5584\u6a21\u578b\u300d\u5605 diagnostic\uff0c\u7528\u569f\u8a2d\u8a08 26/27 \u7ba1\u9053\u3002"
+  }
+}

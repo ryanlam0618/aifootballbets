@@ -1,0 +1,126 @@
+{
+  "lines": {
+    "-0.5": {
+      "coverage": 17055,
+      "coverage_flag": false,
+      "fit": 12015,
+      "oos1_rows": 2508,
+      "oos2_rows": 2532,
+      "b_table_ratio": 0.0,
+      "ll_oos1": 0.6155834730684109,
+      "ll_oos2": 0.6294278453366541,
+      "oos1_best": {
+        "n_bets": 414,
+        "roi": 0.1021,
+        "combo": {
+          "slip": 0.0,
+          "comm": 0.0,
+          "ev_thr": 0.08,
+          "stake_mode": "flat100",
+          "book_f": null,
+          "exclude_high_half": false,
+          "min_odds": 1.5
+        }
+      },
+      "oos2": {
+        "n_bets": 413,
+        "staked": 41300.0,
+        "pnl": -1164.0,
+        "roi": -0.0282,
+        "final_bankroll": 8836.0,
+        "roi_bootstrap": {
+          "n": 413,
+          "roi": -0.02818401937046005,
+          "ci_low": -0.17317675544794192,
+          "ci_high": 0.12230205811138013
+        }
+      },
+      "verdict": "dead"
+    },
+    "-0.75": {
+      "coverage": 16659,
+      "coverage_flag": false,
+      "fit": 11781,
+      "oos1_rows": 2428,
+      "oos2_rows": 2450,
+      "b_table_ratio": 0.2947,
+      "ll_oos1": 0.4895173562931748,
+      "ll_oos2": 0.5115296588123696,
+      "oos1_best": {
+        "n_bets": 323,
+        "roi": -0.0107,
+        "combo": {
+          "slip": 0.0,
+          "comm": 0.0,
+          "ev_thr": 0.04,
+          "stake_mode": "flat100",
+          "book_f": null,
+          "exclude_high_half": true,
+          "min_odds": null
+        }
+      },
+      "oos2": {
+        "n_bets": 434,
+        "staked": 43400.0,
+        "pnl": -5743.0,
+        "roi": -0.1323,
+        "final_bankroll": 4257.0,
+        "roi_bootstrap": {
+          "n": 434,
+          "roi": -0.13232718894009218,
+          "ci_low": -0.24571630184331797,
+          "ci_high": -0.014398329493087588
+        }
+      },
+      "verdict": "dead"
+    },
+    "-1.0": {
+      "coverage": 15379,
+      "coverage_flag": false,
+      "fit": 10964,
+      "oos1_rows": 2177,
+      "oos2_rows": 2238,
+      "b_table_ratio": 0.3099,
+      "ll_oos1": 0.5253715544516516,
+      "ll_oos2": 0.5404523371585214,
+      "oos1_best": {
+        "n_bets": 55,
+        "roi": 0.263,
+        "combo": {
+          "slip": 0.02,
+          "comm": 0.025,
+          "ev_thr": 0.0,
+          "stake_mode": "kelly_1_8",
+          "book_f": null,
+          "exclude_high_half": true,
+          "min_odds": null
+        }
+      },
+      "oos2": {
+        "n_bets": 115,
+        "staked": 12396.43,
+        "pnl": -1692.59,
+        "roi": -0.1365,
+        "final_bankroll": 8307.41,
+        "roi_bootstrap": {
+          "n": 115,
+          "roi": -0.16698043478260877,
+          "ci_low": -0.4433556739130435,
+          "ci_high": 0.1283194532608693
+        }
+      },
+      "verdict": "dead"
+    }
+  },
+  "dsr_note": "3 independent line trials; DSR=3 recorded as caveat",
+  "control_minus025": {
+    "oos1": {
+      "roi": 0.0641,
+      "n": 133
+    },
+    "oos2": {
+      "roi": 0.0851,
+      "n": 153
+    }
+  }
+}
