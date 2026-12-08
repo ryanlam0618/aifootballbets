@@ -1,0 +1,98 @@
+{
+  "arms": {
+    "control": {
+      "features": [
+        "P_odds",
+        "C_odds",
+        "home_xg_for",
+        "home_xg_against",
+        "away_xg_for",
+        "away_xg_against",
+        "book",
+        "movement"
+      ],
+      "oos1_nll_by_variant": {
+        "raw": 0.9937198537769948,
+        "temperature": 0.9928982069536129,
+        "platt": 0.9876505589969558
+      },
+      "chosen": "platt",
+      "nll_oos1": 0.9876505589969558,
+      "nll_oos2": 1.0019336267068786
+    },
+    "treat": {
+      "features": [
+        "P_odds",
+        "C_odds",
+        "home_xg_for",
+        "home_xg_against",
+        "away_xg_for",
+        "away_xg_against",
+        "book",
+        "movement",
+        "dP_DC_draw",
+        "dP_DC_m1",
+        "lam_div_home",
+        "lam_div_away",
+        "dc_pcover_minus_market",
+        "dc_pdraw"
+      ],
+      "oos1_nll_by_variant": {
+        "raw": 0.9930571649468353,
+        "temperature": 0.9923002894018956,
+        "platt": 0.9873123864004892
+      },
+      "chosen": "platt",
+      "nll_oos1": 0.9873123864004892,
+      "nll_oos2": 1.0015653255039147
+    }
+  },
+  "oos1": {
+    "control": {
+      "n_bets": 117,
+      "staked": 11700.0,
+      "pnl": 273.0,
+      "roi": 0.0233
+    },
+    "treat": {
+      "n_bets": 107,
+      "staked": 10700.0,
+      "pnl": 129.0,
+      "roi": 0.0121
+    }
+  },
+  "oos2": {
+    "control": {
+      "n_bets": 140,
+      "staked": 14000.0,
+      "pnl": -266.0,
+      "roi": -0.019
+    },
+    "treat": {
+      "n_bets": 122,
+      "staked": 12200.0,
+      "pnl": -286.0,
+      "roi": -0.0234
+    },
+    "nll_gain_paired_boot": {
+      "mean_diff": -0.00036830120296382773,
+      "ci_low": -0.00082651982780656,
+      "ci_high": 8.909776209659326e-05
+    },
+    "roi_paired_boot_shared": {
+      "n_common": 109,
+      "mean_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    }
+  },
+  "verdict": {
+    "nll_gain_sign": "treat_minus_control (negative = treat better)",
+    "oos2_nll_gain_ci_excludes_zero": false,
+    "oos2_nll_gain_favors_treat": false,
+    "oos2_roi_treat": -0.0234,
+    "oos2_roi_control": -0.019,
+    "roi_not_worse": false,
+    "adopt": false
+  }
+}

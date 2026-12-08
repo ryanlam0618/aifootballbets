@@ -1,0 +1,118 @@
+{
+  "arms": {
+    "control": {
+      "features": [
+        "P_odds",
+        "C_odds",
+        "home_xg_for",
+        "home_xg_against",
+        "away_xg_for",
+        "away_xg_against",
+        "book",
+        "movement"
+      ],
+      "ll_oos1": 0.6297833161409945,
+      "ll_oos2": 0.6448725324998356
+    },
+    "treat": {
+      "features": [
+        "P_odds",
+        "C_odds",
+        "home_xg_for",
+        "home_xg_against",
+        "away_xg_for",
+        "away_xg_against",
+        "book",
+        "movement",
+        "dP_DC_draw",
+        "dP_DC_m1",
+        "lam_div_home",
+        "lam_div_away",
+        "dc_pcover_minus_market",
+        "dc_pdraw"
+      ],
+      "ll_oos1": 0.6285083512338195,
+      "ll_oos2": 0.6463456448550815
+    }
+  },
+  "oos1": {
+    "ll_gain_paired_boot": {
+      "mean_diff": -0.0012749649071749358,
+      "ci_low": -0.0019602625434072206,
+      "ci_high": -0.0005892737005496446
+    },
+    "control": {
+      "n_combos": 2160,
+      "n_valid": 2160,
+      "best": {
+        "slip": 0.0,
+        "comm": 0.0,
+        "ev_thr": 0.08,
+        "stake_mode": "flat100",
+        "book_f": "bet365",
+        "exclude_high_half": true,
+        "min_odds": 1.5,
+        "n_bets": 133,
+        "staked": 13300.0,
+        "pnl": 852.0,
+        "roi": 0.0641,
+        "final_bankroll": 10852.0
+      }
+    },
+    "treat": {
+      "n_combos": 2160,
+      "n_valid": 2160,
+      "best": {
+        "slip": 0.02,
+        "comm": 0.025,
+        "ev_thr": 0.08,
+        "stake_mode": "flat100",
+        "book_f": "bet365",
+        "exclude_high_half": true,
+        "min_odds": 1.5,
+        "n_bets": 95,
+        "staked": 9500.0,
+        "pnl": 811.75,
+        "roi": 0.0854,
+        "final_bankroll": 10811.75
+      }
+    }
+  },
+  "oos2": {
+    "control": {
+      "n_bets": 153,
+      "staked": 15300.0,
+      "pnl": 1302.0,
+      "roi": 0.0851,
+      "final_bankroll": 11302.0
+    },
+    "treat": {
+      "n_bets": 167,
+      "staked": 16700.0,
+      "pnl": 982.0,
+      "roi": 0.0588,
+      "final_bankroll": 10982.0
+    },
+    "roi_paired_boot_shared": {
+      "n_common": 130,
+      "mean_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "ll_gain_paired_boot": {
+      "mean_diff": 0.0014731123552459424,
+      "ci_low": 0.0007234435986991361,
+      "ci_high": 0.002214058266293853
+    }
+  },
+  "verdict": {
+    "ll_gain_sign": "treat_minus_control (negative = treat better)",
+    "oos2_ll_gain_ci_excludes_zero": true,
+    "oos2_ll_gain_favors_treat": false,
+    "oos2_roi_treat": 0.0588,
+    "oos2_roi_control": 0.0851,
+    "roi_not_worse": false,
+    "roi_shared_bet_boot_note": "degenerate (same bet same odds same return); portfolio-level ROI compared instead",
+    "adopt": false
+  }
+}
